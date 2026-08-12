@@ -1,0 +1,1216 @@
+order_id,order_date,customer_id,product_id,product_name,category,region,quantity,unit_price
+ORD11150,05-21-2024,C126,P006,Backpack,Accessories,West,10,1599.0
+ORD10067,2024-02-01,C149,P001,Wireless Mouse,Electronics,South,3,799.0
+ORD10040,10/02/2024,C127,P001,Wireless Mouse,Electronics,north,3,799.0
+ORD10597,11-27-2024,C148,P006,Backpack,Accessories, East ,3,1599.0
+ORD11032,01-29-2024,C152,P004,Desk Lamp,Home,West,2,899.0
+ORD10365,2024-02-11,C105,P005,Water Bottle,Home,East,10,349.0
+ORD10828,02-13-2024,C151,P005,Water Bottle,Home,North,1,349.0
+ORD10384,2024-12-31,C135,P008,USB-C Cable,Electronics,South,3,299.0
+ORD10411,2024-04-01,C117,P005,Water Bottle,Home, East ,10,349.0
+ORD10646,01/11/2024,C102,P003,Notebook,Stationery,North,1,60.0
+ORD10138,28/10/2024,C135,P003,Notebook,Stationery,north,2,60.0
+ORD10724,21/02/2024,C144,P001,Wireless Mouse,Electronics,north,,799.0
+ORD11004,2025-03-24,C135,P008,USB-C Cable,Electronics,West,10,299.0
+ORD10767,04-25-2024,C158,P005,Water Bottle,Home, East ,1,349.0
+ORD11093,30/03/2024,C156,P005,Water Bottle,Home,north,5,349.0
+ORD10940,01-20-2025,C128,P002,Mechanical Keyboard,Electronics, East ,1,2499.0
+ORD11038,2025-03-17,C133,P002,Mechanical Keyboard,Electronics, East ,1,2499.0
+ORD10066,2025-04-26,C153,P006,Backpack,Accessories,East,5,1599.0
+ORD11180,2024-03-28,C134,P002,Mechanical Keyboard,Electronics,West,3,2499.0
+ORD10163,2024-06-25,C121,P008,USB-C Cable,Electronics, East ,1,299.0
+ORD11086,01/04/2024,C135,P005,Water Bottle,Home,north,1,349.0
+ORD10651,2024-12-28,C116,P005,Water Bottle,Home,north,5,349.0
+ORD10688,2024-01-17,C142,P007,Ballpoint Pen (Pack of 10),Stationery,East,,120.0
+ORD10904,02-03-2025,C119,P006,Backpack,Accessories, East ,5,1599.0
+ORD10580,2024-04-01,C130,P001,Wireless Mouse,Electronics,north,1,799.0
+ORD10542,09-12-2024,C116,P004,Desk Lamp,Home,SOUTH,2,899.0
+ORD11106,2024-07-22,C127,P008,USB-C Cable,Electronics,South,1,
+ORD10487,04-15-2025,C104,P004,Desk Lamp,Home,SOUTH,5,899.0
+ORD10795,01-05-2024,C118,P001,Wireless Mouse,Electronics,SOUTH,2,799.0
+ORD10117,02-20-2024,C117,P005,Water Bottle,Home, East ,1,
+ORD10797,2025-02-21,C124,P002,Mechanical Keyboard,Electronics, East ,1,2499.0
+ORD10463,07-14-2024,C154,P005,Water Bottle,Home,South,2,349.0
+ORD10614,2024-08-04,C101,P006,Backpack,Accessories,East,1,1599.0
+ORD10702,27/08/2024,C125,P005,Water Bottle,Home,North,1,349.0
+ORD10695,11-07-2024,C151,P006,Backpack,Accessories,East,5,1599.0
+ORD10025,23/05/2024,C115,P007,Ballpoint Pen (Pack of 10),Stationery, East ,3,120.0
+ORD11181,2025-05-12,C125,P002,Mechanical Keyboard,Electronics, East ,5,2499.0
+ORD10408,2025-02-15,C109,P008,USB-C Cable,Electronics,South,1,299.0
+ORD10481,2024-12-23,C126,P003,Notebook,Stationery, East ,1,60.0
+ORD10608,28/03/2024,C147,P003,Notebook,Stationery,North,3,60.0
+ORD10351,04-15-2024,C110,P006,Backpack,Accessories,West,1,1599.0
+ORD10293,08/12/2024,C124,P001,Wireless Mouse,Electronics,East,5,799.0
+ORD10947,23/02/2024,C129,P001,Wireless Mouse,Electronics,SOUTH,2,
+ORD10589,2025-05-12,C111,P002,Mechanical Keyboard,Electronics, East ,1,2499.0
+ORD10081,2024-04-12,C148,P004,Desk Lamp,Home,East,10,899.0
+ORD10332,2024-04-07,C114,P007,Ballpoint Pen (Pack of 10),Stationery,SOUTH,2,120.0
+ORD10728,17/06/2024,C126,P002,Mechanical Keyboard,Electronics,East,1,2499.0
+ORD10842,01/12/2024,C147,P007,Ballpoint Pen (Pack of 10),Stationery,West,3,120.0
+ORD10195,01-27-2025,C115,P003,Notebook,Stationery,North,10,60.0
+ORD10094,2024-10-11,C130,P005,Water Bottle,Home, East ,1,349.0
+ORD10120,05-15-2024,C120,P006,Backpack,Accessories,North,1,1599.0
+ORD10404,21/09/2024,C152,P007,Ballpoint Pen (Pack of 10),Stationery,SOUTH,1,120.0
+ORD11080,2024-02-15,C113,P006,Backpack,Accessories,north,3,1599.0
+ORD10276,2025-02-10,C133,P002,Mechanical Keyboard,Electronics,South,1,2499.0
+ORD11011,08/02/2025,C112,P002,Mechanical Keyboard,Electronics,East,3,2499.0
+ORD10215,21/02/2024,C115,P002,Mechanical Keyboard,Electronics,north,5,2499.0
+ORD10514,2024-05-30,C110,P004,Desk Lamp,Home,South,1,899.0
+ORD10810,17/06/2024,C142,P008,USB-C Cable,Electronics,North,1,299.0
+ORD10866,03-18-2025,C141,P007,Ballpoint Pen (Pack of 10),Stationery,East,5,120.0
+ORD10617,2024-04-20,C142,P001,Wireless Mouse,Electronics,West,1,799.0
+ORD10173,17/07/2024,C151,P008,USB-C Cable,Electronics,north,2,299.0
+ORD10746,03-26-2024,C152,P007,Ballpoint Pen (Pack of 10),Stationery, East ,10,120.0
+ORD11035,01-26-2025,C116,P004,Desk Lamp,Home,South,5,899.0
+ORD11199,2025-02-09,C150,P004,Desk Lamp,Home,North,10,899.0
+ORD10429,13/03/2024,C130,P005,Water Bottle,Home,West,2,349.0
+ORD10727,26/06/2024,C150,P002,Mechanical Keyboard,Electronics,East,1,2499.0
+ORD11126,05/06/2025,C132,P007,Ballpoint Pen (Pack of 10),Stationery,SOUTH,10,120.0
+ORD10390,2024-08-18,C150,P006,Backpack,Accessories,North,5,1599.0
+ORD10279,2025-06-24,C136,P008,USB-C Cable,Electronics,SOUTH,5,299.0
+ORD11135,2024-06-29,C105,P007,Ballpoint Pen (Pack of 10),Stationery,South,3,120.0
+ORD10177,29/08/2024,C126,P004,Desk Lamp,Home,East,10,899.0
+ORD10619,2024-02-10,C129,P002,Mechanical Keyboard,Electronics,South,1,2499.0
+ORD10416,09-21-2024,C135,P008,USB-C Cable,Electronics, East ,1,299.0
+ORD10944,10-11-2024,C152,P008,USB-C Cable,Electronics,North,2,299.0
+ORD10855,09-27-2024,C116,P006,Backpack,Accessories,East,5,1599.0
+ORD11102,2024-04-19,C139,P008,USB-C Cable,Electronics,North,10,299.0
+ORD10813,12-23-2024,C137,P006,Backpack,Accessories,East,2,1599.0
+ORD10679,2025-05-13,C104,P006,Backpack,Accessories,South,2,1599.0
+ORD10039,06-01-2024,,P008,USB-C Cable,Electronics,north,5,299.0
+ORD10858,04-25-2024,C145,P002,Mechanical Keyboard,Electronics,North,10,2499.0
+ORD10756,02/07/2024,C129,P006,Backpack,Accessories,South,1,1599.0
+ORD10046,2024-09-28,C116,P006,Backpack,Accessories,North,1,1599.0
+ORD11111,2025-06-07,C148,P008,USB-C Cable,Electronics,East,2,299.0
+ORD10307,12/03/2025,C111,P002,Mechanical Keyboard,Electronics,SOUTH,1,2499.0
+ORD10621,01-31-2024,C103,P005,Water Bottle,Home,north,2,349.0
+ORD10630,2024-08-19,C131,P008,USB-C Cable,Electronics,South,3,299.0
+ORD10622,01-26-2025,C125,P005,Water Bottle,Home,South,2,349.0
+ORD10287,2024-10-03,,P006,Backpack,Accessories,North,1,1599.0
+ORD11168,09/04/2024,C122,P004,Desk Lamp,Home, East ,3,899.0
+ORD10357,2024-09-08,C131,P004,Desk Lamp,Home,East,10,899.0
+ORD10186,04-20-2025,C134,P002,Mechanical Keyboard,Electronics,South,3,2499.0
+ORD10635,25/10/2024,C148,P007,Ballpoint Pen (Pack of 10),Stationery,north,1,120.0
+ORD10153,20/03/2024,C147,P004,Desk Lamp,Home,North,,899.0
+ORD10926,06/07/2024,C106,P007,Ballpoint Pen (Pack of 10),Stationery,North,2,120.0
+ORD10943,07/02/2024,C114,P002,Mechanical Keyboard,Electronics, East ,2,2499.0
+ORD10460,12-05-2024,C103,P004,Desk Lamp,Home,East,10,899.0
+ORD10339,2025-06-05,C156,P005,Water Bottle,Home, East ,1,349.0
+ORD10084,2024-04-26,C103,P008,USB-C Cable,Electronics,East,10,299.0
+ORD10827,2024-07-25,C127,P005,Water Bottle,Home,West,10,349.0
+ORD10625,03-10-2024,C159,P003,Notebook,Stationery, East ,5,60.0
+ORD10217,2024-10-22,C103,P006,Backpack,Accessories,East,5,1599.0
+ORD10961,06-14-2025,C121,P003,Notebook,Stationery,West,1,60.0
+ORD10350,23/05/2025,C145,P007,Ballpoint Pen (Pack of 10),Stationery,north,2,120.0
+ORD10164,16/10/2024,C139,P004,Desk Lamp,Home,West,10,899.0
+ORD11195,25/01/2025,C135,P003,Notebook,Stationery,West,10,60.0
+ORD10798,10-22-2024,C108,P006,Backpack,Accessories,West,1,1599.0
+ORD10825,30/09/2024,C104,P007,Ballpoint Pen (Pack of 10),Stationery, East ,3,120.0
+ORD10562,02-05-2024,C108,P004,Desk Lamp,Home,West,2,899.0
+ORD10456,03/09/2024,C110,P003,Notebook,Stationery, East ,10,60.0
+ORD10613,2024-10-21,C139,P002,Mechanical Keyboard,Electronics,SOUTH,1,2499.0
+ORD10299,03-04-2025,C132,P008,USB-C Cable,Electronics,north,10,299.0
+ORD10329,10/06/2024,C153,P001,Wireless Mouse,Electronics,North,1,799.0
+ORD11065,10-16-2024,C125,P007,Ballpoint Pen (Pack of 10),Stationery,East,10,120.0
+ORD11130,12/01/2025,C107,P001,Wireless Mouse,Electronics, East ,2,
+ORD10530,02-14-2025,C102,P005,Water Bottle,Home,East,2,349.0
+ORD10523,2025-06-19,,P007,Ballpoint Pen (Pack of 10),Stationery,South,,120.0
+ORD11073,04-06-2024,C136,P004,Desk Lamp,Home,north,1,899.0
+ORD10286,02/02/2025,C145,P002,Mechanical Keyboard,Electronics,East,1,2499.0
+ORD10102,2024-05-19,C112,P004,Desk Lamp,Home,north,10,899.0
+ORD10649,02-27-2025,C144,P002,Mechanical Keyboard,Electronics,West,2,2499.0
+ORD11108,10/05/2024,C107,P004,Desk Lamp,Home,SOUTH,10,899.0
+ORD10626,27/02/2025,C109,P002,Mechanical Keyboard,Electronics,East,1,2499.0
+ORD10096,2025-04-10,C125,P007,Ballpoint Pen (Pack of 10),Stationery,East,10,120.0
+ORD11037,2025-05-18,C119,P005,Water Bottle,Home,SOUTH,2,
+ORD10229,31/10/2024,C119,P008,USB-C Cable,Electronics,South,2,299.0
+ORD10684,10/05/2024,,P006,Backpack,Accessories,north,1,1599.0
+ORD11089,2025-02-02,C106,P006,Backpack,Accessories,north,2,1599.0
+ORD10808,12-17-2024,C131,P008,USB-C Cable,Electronics,South,10,299.0
+ORD10736,30/01/2024,C103,P006,Backpack,Accessories,North,10,1599.0
+ORD10183,03-28-2024,C136,P007,Ballpoint Pen (Pack of 10),Stationery,north,1,120.0
+ORD10457,21/03/2024,C141,P005,Water Bottle,Home,north,1,349.0
+ORD10857,23/04/2025,C102,P004,Desk Lamp,Home,North,1,899.0
+ORD10405,2025-04-14,C135,P002,Mechanical Keyboard,Electronics,West,1,2499.0
+ORD10412,02-27-2024,C131,P008,USB-C Cable,Electronics, East ,2,299.0
+ORD10850,04-07-2024,C127,P007,Ballpoint Pen (Pack of 10),Stationery,SOUTH,2,120.0
+ORD10261,18/08/2024,C111,P007,Ballpoint Pen (Pack of 10),Stationery,South,5,120.0
+ORD10675,2025-04-17,C104,P006,Backpack,Accessories,West,3,1599.0
+ORD10681,05-22-2024,C142,P002,Mechanical Keyboard,Electronics,East,5,2499.0
+ORD10960,11-14-2024,C132,P001,Wireless Mouse,Electronics,East,1,799.0
+ORD10876,03/05/2025,,P002,Mechanical Keyboard,Electronics,north,,2499.0
+ORD10187,2024-10-27,C145,P008,USB-C Cable,Electronics, East ,1,299.0
+ORD10398,2025-01-13,C124,P008,USB-C Cable,Electronics,North,2,299.0
+ORD11171,15/12/2024,C146,P003,Notebook,Stationery,north,1,60.0
+ORD10239,09-20-2024,C107,P003,Notebook,Stationery,East,10,60.0
+ORD10308,21/07/2024,C140,P004,Desk Lamp,Home,SOUTH,5,899.0
+ORD11071,01/04/2024,C149,P005,Water Bottle,Home,SOUTH,1,349.0
+ORD10768,13/08/2024,C107,P008,USB-C Cable,Electronics,South,1,299.0
+ORD11084,01-16-2025,C140,P004,Desk Lamp,Home,SOUTH,1,899.0
+ORD10878,2024-07-11,,P002,Mechanical Keyboard,Electronics,South,,2499.0
+ORD10732,22/12/2024,C105,P001,Wireless Mouse,Electronics,SOUTH,1,799.0
+ORD10641,2024-06-02,C149,P003,Notebook,Stationery,north,5,60.0
+ORD10573,04-19-2025,C150,P008,USB-C Cable,Electronics,East,2,299.0
+ORD10770,08/06/2025,C143,P001,Wireless Mouse,Electronics,north,1,799.0
+ORD10007,2024-12-29,C140,P004,Desk Lamp,Home,West,1,899.0
+ORD10791,01/03/2024,C102,P008,USB-C Cable,Electronics,North,5,299.0
+ORD10294,11/02/2025,C144,P003,Notebook,Stationery,East,2,60.0
+ORD10983,2024-09-24,C108,P005,Water Bottle,Home,SOUTH,2,349.0
+ORD10915,2025-02-22,C135,P008,USB-C Cable,Electronics,SOUTH,1,299.0
+ORD10469,05-15-2024,C118,P004,Desk Lamp,Home,South,2,899.0
+ORD10631,2024-07-28,C114,P007,Ballpoint Pen (Pack of 10),Stationery,East,1,120.0
+ORD10574,03-14-2024,C109,P001,Wireless Mouse,Electronics,North,3,799.0
+ORD11042,01-08-2024,C106,P004,Desk Lamp,Home,West,10,
+ORD10967,2025-01-03,C112,P001,Wireless Mouse,Electronics,South,1,799.0
+ORD10233,08-19-2024,C137,P005,Water Bottle,Home,North,1,349.0
+ORD10552,2024-03-02,C103,P005,Water Bottle,Home,north,2,349.0
+ORD10027,2025-02-14,C110,P001,Wireless Mouse,Electronics, East ,1,799.0
+ORD10938,2025-05-02,C108,P008,USB-C Cable,Electronics,North,,299.0
+ORD10666,2024-11-15,C106,P002,Mechanical Keyboard,Electronics,West,3,2499.0
+ORD10034,2024-03-11,C132,P008,USB-C Cable,Electronics,North,1,299.0
+ORD10895,2024-05-21,C109,P008,USB-C Cable,Electronics,SOUTH,10,299.0
+ORD10471,02-24-2024,,P005,Water Bottle,Home, East ,5,349.0
+ORD10656,05/05/2025,C121,P007,Ballpoint Pen (Pack of 10),Stationery, East ,1,120.0
+ORD11017,2025-03-14,C148,P004,Desk Lamp,Home,South,1,899.0
+ORD10981,2024-08-21,C134,P002,Mechanical Keyboard,Electronics, East ,2,2499.0
+ORD10964,13/02/2024,C121,P006,Backpack,Accessories,north,3,1599.0
+ORD11155,26/05/2024,C103,P007,Ballpoint Pen (Pack of 10),Stationery,South,2,120.0
+ORD10571,2024-01-23,C112,P008,USB-C Cable,Electronics,SOUTH,2,299.0
+ORD10689,03-11-2025,C141,P008,USB-C Cable,Electronics,South,5,299.0
+ORD10210,12-14-2024,C128,P008,USB-C Cable,Electronics,SOUTH,1,299.0
+ORD10145,01-27-2024,C114,P006,Backpack,Accessories, East ,1,1599.0
+ORD10454,11/09/2024,C144,P004,Desk Lamp,Home,north,3,899.0
+ORD10696,10-25-2024,C110,P005,Water Bottle,Home,SOUTH,1,349.0
+ORD11105,03-25-2025,C111,P006,Backpack,Accessories,East,2,1599.0
+ORD10715,02-04-2025,C117,P003,Notebook,Stationery,North,1,60.0
+ORD10974,06-20-2024,C130,P008,USB-C Cable,Electronics,SOUTH,2,299.0
+ORD10642,01/04/2025,C126,P003,Notebook,Stationery, East ,1,60.0
+ORD10902,06-24-2025,C158,P007,Ballpoint Pen (Pack of 10),Stationery,SOUTH,2,120.0
+ORD11186,2024-10-31,C157,P005,Water Bottle,Home, East ,1,349.0
+ORD11117,2024-11-25,C111,P007,Ballpoint Pen (Pack of 10),Stationery,East,2,120.0
+ORD10988,02-17-2025,C122,P001,Wireless Mouse,Electronics, East ,10,799.0
+ORD10086,19/06/2025,C138,P004,Desk Lamp,Home,north,1,899.0
+ORD10394,09-28-2024,C135,P006,Backpack,Accessories,South,2,1599.0
+ORD10324,06/02/2025,C153,P003,Notebook,Stationery,South,2,60.0
+ORD10483,2024-09-06,C115,P001,Wireless Mouse,Electronics,SOUTH,1,799.0
+ORD10867,01/04/2025,C153,P005,Water Bottle,Home,East,1,349.0
+ORD10837,11-20-2024,C156,P002,Mechanical Keyboard,Electronics,East,2,2499.0
+ORD10008,23/01/2025,C134,P005,Water Bottle,Home,north,1,349.0
+ORD10168,2025-06-23,C144,P007,Ballpoint Pen (Pack of 10),Stationery, East ,3,120.0
+ORD10740,2024-12-09,C140,P006,Backpack,Accessories,West,1,1599.0
+ORD10423,02-17-2025,C115,P005,Water Bottle,Home,South,2,349.0
+ORD10150,10-17-2024,C132,P008,USB-C Cable,Electronics,East,5,299.0
+ORD10498,08/01/2025,C119,P008,USB-C Cable,Electronics,East,10,299.0
+ORD10450,03-07-2025,C124,P007,Ballpoint Pen (Pack of 10),Stationery,West,5,120.0
+ORD10140,16/11/2024,C129,P008,USB-C Cable,Electronics,West,2,299.0
+ORD10731,06-27-2024,C117,P008,USB-C Cable,Electronics,South,1,299.0
+ORD10743,01-15-2024,C137,P007,Ballpoint Pen (Pack of 10),Stationery, East ,10,120.0
+ORD11103,2025-06-10,C106,P006,Backpack,Accessories,West,1,1599.0
+ORD10885,14/06/2024,C122,P002,Mechanical Keyboard,Electronics,north,10,2499.0
+ORD10648,10/03/2024,C120,P006,Backpack,Accessories,North,1,1599.0
+ORD11138,2024-02-14,C124,P003,Notebook,Stationery,north,1,
+ORD10504,2025-06-06,C154,P007,Ballpoint Pen (Pack of 10),Stationery, East ,2,120.0
+ORD10377,2024-06-26,C151,P001,Wireless Mouse,Electronics,north,2,799.0
+ORD10148,2024-03-27,C119,P007,Ballpoint Pen (Pack of 10),Stationery,East,10,120.0
+ORD10137,2024-05-31,C104,P002,Mechanical Keyboard,Electronics,SOUTH,10,2499.0
+ORD10615,01-20-2025,C109,P005,Water Bottle,Home,north,10,349.0
+ORD10468,11-17-2024,C144,P008,USB-C Cable,Electronics,South,1,299.0
+ORD10979,22/02/2025,C121,P004,Desk Lamp,Home,West,1,899.0
+ORD10492,27/05/2024,C150,P003,Notebook,Stationery,South,2,60.0
+ORD10893,02-12-2024,C139,P008,USB-C Cable,Electronics,North,1,299.0
+ORD10758,06/03/2025,C134,P001,Wireless Mouse,Electronics,West,2,799.0
+ORD10100,26/04/2024,C135,P004,Desk Lamp,Home,East,1,899.0
+ORD10830,2025-05-27,C146,P006,Backpack,Accessories,West,1,1599.0
+ORD10213,12-01-2024,C115,P005,Water Bottle,Home, East ,5,349.0
+ORD10774,05-01-2025,C138,P007,Ballpoint Pen (Pack of 10),Stationery,South,5,120.0
+ORD10725,26/04/2024,C137,P002,Mechanical Keyboard,Electronics,north,10,2499.0
+ORD10058,10-10-2024,C130,P007,Ballpoint Pen (Pack of 10),Stationery,South,10,120.0
+ORD11034,03-23-2024,C124,P002,Mechanical Keyboard,Electronics,SOUTH,1,2499.0
+ORD10946,2024-10-07,C136,P003,Notebook,Stationery,South,1,60.0
+ORD10494,2025-06-08,C157,P002,Mechanical Keyboard,Electronics,South,2,2499.0
+ORD10620,12-29-2024,C110,P005,Water Bottle,Home,West,3,
+ORD10949,18/07/2024,C134,P004,Desk Lamp,Home,East,,899.0
+ORD10060,28/02/2025,C144,P002,Mechanical Keyboard,Electronics,South,1,2499.0
+ORD11007,06-19-2025,C128,P004,Desk Lamp,Home,SOUTH,1,899.0
+ORD10031,09-09-2024,C125,P002,Mechanical Keyboard,Electronics,SOUTH,1,2499.0
+ORD10026,2024-04-10,C159,P003,Notebook,Stationery,West,2,60.0
+ORD10853,01/04/2024,C159,P003,Notebook,Stationery,South,2,60.0
+ORD10966,16/03/2024,C152,P006,Backpack,Accessories,South,5,1599.0
+ORD10388,04-20-2024,C115,P006,Backpack,Accessories,North,10,1599.0
+ORD10553,01-03-2025,C128,P005,Water Bottle,Home, East ,10,349.0
+ORD11129,16/05/2024,C109,P001,Wireless Mouse,Electronics,East,2,799.0
+ORD11200,02-28-2025,C156,P006,Backpack,Accessories,north,2,1599.0
+ORD10996,09-09-2024,C109,P004,Desk Lamp,Home,East,10,899.0
+ORD10224,05-31-2024,C146,P001,Wireless Mouse,Electronics,South,10,799.0
+ORD10670,04-27-2025,C134,P002,Mechanical Keyboard,Electronics,north,2,2499.0
+ORD10161,28/01/2025,C154,P006,Backpack,Accessories,North,2,1599.0
+ORD10881,2025-02-05,C115,P008,USB-C Cable,Electronics, East ,1,299.0
+ORD11002,12-17-2024,C144,P001,Wireless Mouse,Electronics,North,10,799.0
+ORD10555,21/03/2024,C132,P003,Notebook,Stationery,East,2,60.0
+ORD10206,04-05-2024,C135,P005,Water Bottle,Home,East,1,349.0
+ORD10036,05/10/2024,C156,P005,Water Bottle,Home,South,1,349.0
+ORD10219,2024-05-27,C121,P002,Mechanical Keyboard,Electronics,East,5,2499.0
+ORD10518,05-31-2025,C106,P002,Mechanical Keyboard,Electronics,West,2,
+ORD10701,02-25-2024,C113,P004,Desk Lamp,Home,SOUTH,10,899.0
+ORD10884,03/03/2025,C135,P001,Wireless Mouse,Electronics,West,1,799.0
+ORD10634,06-15-2025,C156,P001,Wireless Mouse,Electronics,West,1,799.0
+ORD10345,30/11/2024,C113,P002,Mechanical Keyboard,Electronics,North,2,2499.0
+ORD10436,16/02/2024,C132,P006,Backpack,Accessories,South,2,1599.0
+ORD10107,2025-04-12,C154,P003,Notebook,Stationery, East ,3,60.0
+ORD10973,06-04-2025,C140,P005,Water Bottle,Home,East,1,349.0
+ORD10560,27/01/2024,C159,P003,Notebook,Stationery,North,5,60.0
+ORD10815,2024-11-08,C137,P004,Desk Lamp,Home,South,2,899.0
+ORD10690,09/07/2024,C152,P003,Notebook,Stationery,north,10,60.0
+ORD10744,06-01-2024,C137,P007,Ballpoint Pen (Pack of 10),Stationery,South,2,120.0
+ORD11067,2024-05-28,C108,P005,Water Bottle,Home,SOUTH,10,349.0
+ORD10185,09-03-2024,C101,P001,Wireless Mouse,Electronics,East,5,799.0
+ORD10003,06-12-2024,C151,P007,Ballpoint Pen (Pack of 10),Stationery,West,2,120.0
+ORD10757,07-28-2024,C144,P002,Mechanical Keyboard,Electronics,South,1,2499.0
+ORD10371,13/10/2024,C122,P001,Wireless Mouse,Electronics,SOUTH,5,799.0
+ORD10838,26/02/2025,C152,P007,Ballpoint Pen (Pack of 10),Stationery,East,1,120.0
+ORD10874,04-05-2025,C137,P002,Mechanical Keyboard,Electronics,SOUTH,5,2499.0
+ORD11029,16/05/2025,C125,P006,Backpack,Accessories,West,10,1599.0
+ORD10913,2024-06-15,C131,P007,Ballpoint Pen (Pack of 10),Stationery,SOUTH,10,120.0
+ORD10882,05-22-2025,C145,P006,Backpack,Accessories,North,1,1599.0
+ORD10692,05-25-2024,C137,P001,Wireless Mouse,Electronics,SOUTH,10,799.0
+ORD10588,06-19-2025,C126,P008,USB-C Cable,Electronics,north,1,299.0
+ORD10566,03/05/2025,C134,P001,Wireless Mouse,Electronics,East,1,
+ORD10730,17/10/2024,,P008,USB-C Cable,Electronics,North,1,299.0
+ORD10650,30/03/2024,C136,P004,Desk Lamp,Home,north,2,899.0
+ORD10569,05/10/2024,C148,P002,Mechanical Keyboard,Electronics,SOUTH,5,2499.0
+ORD11189,04-26-2024,C159,P006,Backpack,Accessories,South,1,1599.0
+ORD11156,2024-06-10,C106,P001,Wireless Mouse,Electronics,East,5,799.0
+ORD11090,06-08-2024,C116,P006,Backpack,Accessories,West,5,
+ORD10556,11/12/2024,C155,P005,Water Bottle,Home,SOUTH,10,349.0
+ORD10400,08-20-2024,C134,P002,Mechanical Keyboard,Electronics,SOUTH,1,2499.0
+ORD10812,01-21-2025,C132,P008,USB-C Cable,Electronics,north,10,299.0
+ORD10069,16/06/2024,C147,P005,Water Bottle,Home,South,3,349.0
+ORD11145,2024-06-03,C158,P006,Backpack,Accessories,East,1,1599.0
+ORD10231,10-21-2024,C149,P002,Mechanical Keyboard,Electronics,West,5,2499.0
+ORD10056,2024-09-12,C144,P007,Ballpoint Pen (Pack of 10),Stationery,South,2,120.0
+ORD10165,2024-12-03,C150,P007,Ballpoint Pen (Pack of 10),Stationery,SOUTH,3,120.0
+ORD10303,26/01/2024,C137,P006,Backpack,Accessories,West,5,1599.0
+ORD10887,03/01/2025,C124,P008,USB-C Cable,Electronics,East,1,299.0
+ORD10809,20/01/2025,C107,P001,Wireless Mouse,Electronics,West,1,799.0
+ORD10227,26/06/2024,C142,P003,Notebook,Stationery,north,2,60.0
+ORD10984,13/01/2024,C125,P005,Water Bottle,Home, East ,2,349.0
+ORD11040,22/02/2025,C111,P004,Desk Lamp,Home,South,1,899.0
+ORD11064,05/02/2025,C154,P007,Ballpoint Pen (Pack of 10),Stationery, East ,2,120.0
+ORD10129,2025-01-02,C123,P004,Desk Lamp,Home,North,3,899.0
+ORD10529,2024-03-31,C109,P007,Ballpoint Pen (Pack of 10),Stationery, East ,1,120.0
+ORD10419,11-08-2024,C114,P003,Notebook,Stationery,north,1,60.0
+ORD10216,09-27-2024,C154,P008,USB-C Cable,Electronics,East,10,299.0
+ORD10197,09/07/2024,C115,P006,Backpack,Accessories,East,5,1599.0
+ORD10348,2024-09-22,C133,P001,Wireless Mouse,Electronics,West,1,799.0
+ORD10462,2025-02-23,C157,P005,Water Bottle,Home,SOUTH,3,349.0
+ORD10787,06/05/2025,C107,P002,Mechanical Keyboard,Electronics,West,5,2499.0
+ORD10668,2025-06-10,C107,P002,Mechanical Keyboard,Electronics,South,2,
+ORD10707,17/10/2024,C143,P001,Wireless Mouse,Electronics,North,5,799.0
+ORD10399,2024-03-04,C116,P008,USB-C Cable,Electronics,East,1,299.0
+ORD10256,2024-02-19,C106,P007,Ballpoint Pen (Pack of 10),Stationery,South,1,120.0
+ORD11152,2024-03-30,C144,P002,Mechanical Keyboard,Electronics,north,5,2499.0
+ORD10440,02-19-2024,C142,P005,Water Bottle,Home,north,1,349.0
+ORD10119,2025-03-27,C140,P005,Water Bottle,Home,SOUTH,1,349.0
+ORD10386,16/04/2024,C151,P001,Wireless Mouse,Electronics,north,1,799.0
+ORD10999,10/06/2024,C125,P007,Ballpoint Pen (Pack of 10),Stationery,SOUTH,1,120.0
+ORD10651,2024-12-28,C116,P005,Water Bottle,Home,north,5,349.0
+ORD11003,11-30-2024,C116,P007,Ballpoint Pen (Pack of 10),Stationery,West,2,120.0
+ORD10852,02-12-2024,C142,P005,Water Bottle,Home,East,5,349.0
+ORD10618,19/11/2024,C132,P005,Water Bottle,Home,South,5,349.0
+ORD11197,04-12-2024,C106,P002,Mechanical Keyboard,Electronics,north,1,2499.0
+ORD10449,2024-07-06,C146,P006,Backpack,Accessories,north,10,1599.0
+ORD10971,01-22-2025,C159,P007,Ballpoint Pen (Pack of 10),Stationery,North,1,120.0
+ORD11001,07-31-2024,C120,P002,Mechanical Keyboard,Electronics,north,1,2499.0
+ORD10166,02/06/2024,C142,P007,Ballpoint Pen (Pack of 10),Stationery,East,2,120.0
+ORD10593,2025-06-15,C119,P005,Water Bottle,Home,SOUTH,1,349.0
+ORD10133,08-31-2024,C101,P005,Water Bottle,Home,North,1,349.0
+ORD10270,11/12/2024,C153,P004,Desk Lamp,Home,South,3,899.0
+ORD10995,11-13-2024,C142,P004,Desk Lamp,Home,West,2,899.0
+ORD10718,2024-12-14,C141,P005,Water Bottle,Home,North,5,349.0
+ORD10093,01-22-2024,C138,P002,Mechanical Keyboard,Electronics,West,1,2499.0
+ORD10596,29/03/2025,C121,P003,Notebook,Stationery,north,1,60.0
+ORD10242,03/12/2024,C115,P006,Backpack,Accessories,North,2,1599.0
+ORD10814,02-27-2024,C122,P001,Wireless Mouse,Electronics,West,3,799.0
+ORD10970,06-24-2024,C115,P002,Mechanical Keyboard,Electronics,South,3,2499.0
+ORD11151,23/08/2024,C134,P004,Desk Lamp,Home,West,5,899.0
+ORD11021,2024-01-07,C133,P004,Desk Lamp,Home,north,2,899.0
+ORD10509,03-20-2024,C111,P005,Water Bottle,Home,north,2,349.0
+ORD10372,2025-05-05,C115,P003,Notebook,Stationery,north,1,60.0
+ORD10907,07/05/2024,C122,P001,Wireless Mouse,Electronics,East,3,799.0
+ORD11099,2025-01-17,C103,P006,Backpack,Accessories,north,1,1599.0
+ORD10528,2024-02-23,C135,P004,Desk Lamp,Home, East ,5,899.0
+ORD10595,2025-03-13,C122,P007,Ballpoint Pen (Pack of 10),Stationery, East ,1,120.0
+ORD10174,2024-06-14,C124,P008,USB-C Cable,Electronics, East ,10,299.0
+ORD10376,03/09/2024,C114,P008,USB-C Cable,Electronics, East ,3,299.0
+ORD10347,05-20-2024,C142,P008,USB-C Cable,Electronics,East,1,299.0
+ORD10761,2024-10-22,C150,P005,Water Bottle,Home, East ,1,349.0
+ORD10078,06/09/2024,,P008,USB-C Cable,Electronics, East ,10,299.0
+ORD10336,08-06-2024,C139,P003,Notebook,Stationery,north,1,60.0
+ORD10090,2025-03-11,C137,P004,Desk Lamp,Home, East ,2,899.0
+ORD10563,2025-03-31,C155,P006,Backpack,Accessories, East ,3,1599.0
+ORD10263,2024-07-14,C128,P004,Desk Lamp,Home,SOUTH,3,899.0
+ORD10375,2024-10-14,C138,P007,Ballpoint Pen (Pack of 10),Stationery,South,2,120.0
+ORD10269,2024-10-29,C159,P004,Desk Lamp,Home,North,1,899.0
+ORD10179,25/04/2025,C130,P003,Notebook,Stationery,East,1,60.0
+ORD10841,05-13-2024,C107,P004,Desk Lamp,Home,East,2,899.0
+ORD10577,02-13-2024,C119,P002,Mechanical Keyboard,Electronics,West,2,2499.0
+ORD10982,13/09/2024,C112,P002,Mechanical Keyboard,Electronics,East,1,2499.0
+ORD10184,03/02/2025,C150,P006,Backpack,Accessories,north,1,1599.0
+ORD10962,2024-12-18,C153,P003,Notebook,Stationery,South,1,60.0
+ORD10991,2025-05-15,C143,P008,USB-C Cable,Electronics,North,2,299.0
+ORD11165,2024-11-12,C104,P004,Desk Lamp,Home,South,,899.0
+ORD10923,20/01/2024,C107,P004,Desk Lamp,Home,north,10,899.0
+ORD10240,06-28-2024,C118,P003,Notebook,Stationery,SOUTH,1,60.0
+ORD10710,10/10/2024,C159,P003,Notebook,Stationery,East,2,60.0
+ORD10693,03-20-2024,C156,P005,Water Bottle,Home,north,10,349.0
+ORD10647,30/06/2024,C111,P002,Mechanical Keyboard,Electronics,North,1,2499.0
+ORD10520,03-17-2025,C138,P002,Mechanical Keyboard,Electronics,SOUTH,,2499.0
+ORD10318,03-27-2025,C123,P002,Mechanical Keyboard,Electronics, East ,2,2499.0
+ORD10922,02-24-2024,C141,P001,Wireless Mouse,Electronics,north,2,799.0
+ORD10334,04-01-2024,C108,P006,Backpack,Accessories, East ,1,1599.0
+ORD10550,02/06/2024,C124,P005,Water Bottle,Home,north,2,349.0
+ORD10873,2025-02-06,C129,P002,Mechanical Keyboard,Electronics,North,1,2499.0
+ORD10156,04-26-2024,C121,P007,Ballpoint Pen (Pack of 10),Stationery,SOUTH,2,120.0
+ORD10565,2024-11-06,C119,P008,USB-C Cable,Electronics, East ,2,299.0
+ORD10582,21/12/2024,C106,P006,Backpack,Accessories,SOUTH,1,1599.0
+ORD10200,06-10-2024,C134,P006,Backpack,Accessories,SOUTH,3,1599.0
+ORD10289,27/02/2025,C120,P006,Backpack,Accessories,north,,1599.0
+ORD10637,18/05/2024,C105,P003,Notebook,Stationery, East ,10,60.0
+ORD11054,2025-05-18,C108,P005,Water Bottle,Home,SOUTH,10,349.0
+ORD11134,08-25-2024,C154,P005,Water Bottle,Home,north,2,349.0
+ORD10015,2025-05-27,C146,P005,Water Bottle,Home,South,5,349.0
+ORD10076,10-09-2024,C151,P006,Backpack,Accessories,West,1,1599.0
+ORD10782,23/10/2024,C140,P003,Notebook,Stationery,East,1,60.0
+ORD10845,01-15-2024,C123,P007,Ballpoint Pen (Pack of 10),Stationery,South,2,120.0
+ORD10238,20/06/2025,C159,P001,Wireless Mouse,Electronics,north,2,799.0
+ORD11179,04-18-2025,C125,P002,Mechanical Keyboard,Electronics,West,2,2499.0
+ORD10624,21/05/2024,C134,P003,Notebook,Stationery,SOUTH,2,60.0
+ORD10198,10-19-2024,C145,P007,Ballpoint Pen (Pack of 10),Stationery,East,1,120.0
+ORD10525,2025-02-10,C136,P005,Water Bottle,Home, East ,2,349.0
+ORD10141,2024-03-28,C143,P006,Backpack,Accessories,East,2,1599.0
+ORD10821,2024-12-21,C151,P002,Mechanical Keyboard,Electronics,East,3,2499.0
+ORD11095,03-10-2025,C159,P001,Wireless Mouse,Electronics,SOUTH,1,799.0
+ORD10253,2024-08-16,C125,P006,Backpack,Accessories,South,1,1599.0
+ORD10713,03-28-2025,C127,P008,USB-C Cable,Electronics,South,1,299.0
+ORD10578,2024-08-11,C112,P002,Mechanical Keyboard,Electronics,West,2,2499.0
+ORD10654,15/10/2024,C140,P001,Wireless Mouse,Electronics,East,3,799.0
+ORD11169,05-03-2025,C109,P007,Ballpoint Pen (Pack of 10),Stationery,north,1,
+ORD10686,26/01/2025,C137,P005,Water Bottle,Home,South,1,349.0
+ORD10246,06-24-2025,C155,P004,Desk Lamp,Home,SOUTH,2,899.0
+ORD10244,2024-08-14,C158,P007,Ballpoint Pen (Pack of 10),Stationery,SOUTH,2,120.0
+ORD10584,11-27-2024,C112,P008,USB-C Cable,Electronics,north,2,299.0
+ORD11078,2024-01-01,C134,P002,Mechanical Keyboard,Electronics,north,1,2499.0
+ORD10575,05-04-2024,C116,P008,USB-C Cable,Electronics,South,1,299.0
+ORD10610,2024-04-01,C127,P004,Desk Lamp,Home,North,2,899.0
+ORD10475,2024-09-14,C120,P007,Ballpoint Pen (Pack of 10),Stationery, East ,5,120.0
+ORD10835,05-04-2024,C119,P001,Wireless Mouse,Electronics,East,2,799.0
+ORD10124,12-01-2024,C130,P007,Ballpoint Pen (Pack of 10),Stationery,North,3,
+ORD10417,2024-08-07,C110,P002,Mechanical Keyboard,Electronics,North,2,2499.0
+ORD10382,01-17-2025,C133,P003,Notebook,Stationery, East ,1,60.0
+ORD10073,06-18-2025,C129,P007,Ballpoint Pen (Pack of 10),Stationery,SOUTH,3,120.0
+ORD10493,02-07-2025,C109,P006,Backpack,Accessories,north,,1599.0
+ORD10012,2024-02-18,C108,P007,Ballpoint Pen (Pack of 10),Stationery,South,3,120.0
+ORD11020,02-25-2024,C121,P005,Water Bottle,Home,South,1,349.0
+ORD10075,30/01/2024,C136,P005,Water Bottle,Home,South,10,349.0
+ORD10847,10-16-2024,C113,P008,USB-C Cable,Electronics,South,5,299.0
+ORD10064,2024-01-28,C134,P003,Notebook,Stationery,South,10,
+ORD10316,03/02/2024,C101,P008,USB-C Cable,Electronics,South,10,299.0
+ORD10337,2024-05-23,C155,P003,Notebook,Stationery,north,5,60.0
+ORD10786,06-22-2025,C157,P003,Notebook,Stationery, East ,2,60.0
+ORD11059,2024-10-30,,P004,Desk Lamp,Home,West,1,899.0
+ORD10583,05-11-2025,C146,P004,Desk Lamp,Home,SOUTH,1,899.0
+ORD10824,03/11/2024,C129,P007,Ballpoint Pen (Pack of 10),Stationery,north,1,120.0
+ORD10773,2024-10-22,C147,P002,Mechanical Keyboard,Electronics,SOUTH,2,2499.0
+ORD10121,10-29-2024,C158,P006,Backpack,Accessories, East ,2,1599.0
+ORD10420,06-17-2025,C129,P005,Water Bottle,Home,West,5,349.0
+ORD10869,07/06/2024,C129,P007,Ballpoint Pen (Pack of 10),Stationery,North,1,120.0
+ORD10248,06/06/2025,C145,P006,Backpack,Accessories,North,10,1599.0
+ORD10817,03/02/2025,C101,P005,Water Bottle,Home,SOUTH,1,349.0
+ORD10601,2024-09-12,C109,P003,Notebook,Stationery,North,1,60.0
+ORD10479,02-22-2024,C102,P006,Backpack,Accessories,SOUTH,10,1599.0
+ORD11076,01-06-2024,C111,P002,Mechanical Keyboard,Electronics,SOUTH,2,2499.0
+ORD10201,2025-05-20,C112,P003,Notebook,Stationery,north,3,60.0
+ORD11158,02-25-2025,C133,P003,Notebook,Stationery,SOUTH,10,60.0
+ORD11198,2025-01-25,C126,P008,USB-C Cable,Electronics,SOUTH,1,299.0
+ORD10739,01/07/2024,C109,P008,USB-C Cable,Electronics,North,10,299.0
+ORD10013,04-24-2025,C138,P003,Notebook,Stationery, East ,1,60.0
+ORD11077,2024-09-19,C136,P008,USB-C Cable,Electronics,North,3,299.0
+ORD10917,08/11/2024,C109,P005,Water Bottle,Home,North,10,349.0
+ORD10658,2024-01-20,C136,P007,Ballpoint Pen (Pack of 10),Stationery, East ,1,120.0
+ORD10586,2024-07-08,C100,P005,Water Bottle,Home,north,2,349.0
+ORD10793,10-11-2024,C101,P004,Desk Lamp,Home,South,2,899.0
+ORD10267,24/05/2025,C119,P007,Ballpoint Pen (Pack of 10),Stationery,north,10,120.0
+ORD10851,2024-02-16,C130,P001,Wireless Mouse,Electronics,East,1,799.0
+ORD10032,07-28-2024,C136,P001,Wireless Mouse,Electronics,West,1,799.0
+ORD10691,2025-01-10,C145,P001,Wireless Mouse,Electronics, East ,10,799.0
+ORD11153,2024-05-16,C101,P006,Backpack,Accessories,South,1,1599.0
+ORD10035,01-09-2024,C134,P006,Backpack,Accessories,South,2,1599.0
+ORD10059,11-23-2024,C145,P008,USB-C Cable,Electronics,East,2,299.0
+ORD10669,2024-09-07,C109,P004,Desk Lamp,Home,north,3,899.0
+ORD10353,2025-03-05,C154,P006,Backpack,Accessories,South,5,1599.0
+ORD10831,02-03-2025,C107,P005,Water Bottle,Home,North,10,349.0
+ORD10721,11/11/2024,C137,P001,Wireless Mouse,Electronics,North,2,799.0
+ORD11044,2024-11-18,C123,P008,USB-C Cable,Electronics,north,3,299.0
+ORD10505,06-18-2024,,P007,Ballpoint Pen (Pack of 10),Stationery,north,3,120.0
+ORD10735,21/03/2025,C103,P003,Notebook,Stationery,SOUTH,1,60.0
+ORD10160,2024-02-08,C132,P005,Water Bottle,Home,north,2,349.0
+ORD10322,09-30-2024,C120,P006,Backpack,Accessories,north,2,1599.0
+ORD10781,18/05/2024,C109,P001,Wireless Mouse,Electronics,South,2,799.0
+ORD10854,10-14-2024,C102,P007,Ballpoint Pen (Pack of 10),Stationery,East,1,120.0
+ORD10437,17/05/2024,C133,P005,Water Bottle,Home,SOUTH,10,349.0
+ORD11018,2024-02-08,C118,P002,Mechanical Keyboard,Electronics,South,1,2499.0
+ORD10476,07-20-2024,C141,P008,USB-C Cable,Electronics,SOUTH,2,299.0
+ORD10459,11-07-2024,C100,P007,Ballpoint Pen (Pack of 10),Stationery,North,5,120.0
+ORD10115,13/09/2024,C137,P003,Notebook,Stationery,West,1,60.0
+ORD11062,06-05-2024,C124,P004,Desk Lamp,Home,East,10,899.0
+ORD10682,2025-04-02,C134,P001,Wireless Mouse,Electronics,SOUTH,1,799.0
+ORD10818,2024-12-13,C113,P002,Mechanical Keyboard,Electronics,North,10,2499.0
+ORD10875,09-22-2024,C113,P005,Water Bottle,Home, East ,3,349.0
+ORD10074,2024-09-08,C146,P005,Water Bottle,Home,West,10,349.0
+ORD10265,04-30-2024,C100,P004,Desk Lamp,Home,East,3,899.0
+ORD11082,01-25-2025,C127,P006,Backpack,Accessories,South,2,1599.0
+ORD10350,23/05/2025,C145,P007,Ballpoint Pen (Pack of 10),Stationery,north,2,120.0
+ORD10497,17/07/2024,C106,P006,Backpack,Accessories,SOUTH,1,1599.0
+ORD10368,14/02/2025,C149,P003,Notebook,Stationery,North,1,60.0
+ORD10890,2024-02-02,C111,P006,Backpack,Accessories,East,2,1599.0
+ORD10262,05/09/2024,C126,P003,Notebook,Stationery,North,10,60.0
+ORD10978,15/06/2025,C108,P003,Notebook,Stationery,East,3,60.0
+ORD10300,2024-04-21,C134,P001,Wireless Mouse,Electronics,SOUTH,3,799.0
+ORD10380,12-05-2024,C114,P001,Wireless Mouse,Electronics,North,1,
+ORD10063,02-18-2025,C131,P004,Desk Lamp,Home,South,10,
+ORD10640,06-07-2025,C133,P002,Mechanical Keyboard,Electronics,SOUTH,10,2499.0
+ORD10567,12/07/2024,C114,P001,Wireless Mouse,Electronics, East ,5,799.0
+ORD11162,03-20-2024,C125,P004,Desk Lamp,Home,north,5,899.0
+ORD10354,2025-01-16,C120,P006,Backpack,Accessories,West,2,1599.0
+ORD11056,07-11-2024,C118,P007,Ballpoint Pen (Pack of 10),Stationery,South,2,120.0
+ORD10587,07-13-2024,C142,P006,Backpack,Accessories,East,2,1599.0
+ORD11047,2024-11-25,C112,P008,USB-C Cable,Electronics,north,10,
+ORD10524,07/06/2024,C151,P001,Wireless Mouse,Electronics,SOUTH,5,799.0
+ORD10911,2025-04-01,C127,P007,Ballpoint Pen (Pack of 10),Stationery,North,5,120.0
+ORD10627,2024-06-04,C157,P005,Water Bottle,Home,SOUTH,10,349.0
+ORD10704,06/10/2024,C140,P006,Backpack,Accessories,North,1,1599.0
+ORD10512,12-04-2024,C107,P003,Notebook,Stationery,north,3,60.0
+ORD10333,01-09-2024,C114,P004,Desk Lamp,Home,North,10,899.0
+ORD10425,08-15-2024,C136,P007,Ballpoint Pen (Pack of 10),Stationery,north,1,120.0
+ORD10546,14/06/2025,C149,P001,Wireless Mouse,Electronics,West,3,799.0
+ORD11118,18/05/2025,C106,P005,Water Bottle,Home,East,10,349.0
+ORD10044,16/07/2024,C150,P004,Desk Lamp,Home,East,10,899.0
+ORD10777,2025-04-19,C153,P008,USB-C Cable,Electronics, East ,1,299.0
+ORD10430,2024-06-03,C133,P004,Desk Lamp,Home, East ,1,899.0
+ORD11107,06-13-2024,C126,P004,Desk Lamp,Home,North,2,899.0
+ORD10916,18/01/2025,C133,P002,Mechanical Keyboard,Electronics,north,3,2499.0
+ORD10600,10-09-2024,C101,P005,Water Bottle,Home,South,2,349.0
+ORD10391,2024-04-17,C118,P008,USB-C Cable,Electronics, East ,1,
+ORD10414,22/07/2024,C102,P004,Desk Lamp,Home, East ,2,899.0
+ORD10237,2024-10-23,C125,P007,Ballpoint Pen (Pack of 10),Stationery,North,1,120.0
+ORD11174,10-13-2024,C110,P002,Mechanical Keyboard,Electronics,North,10,2499.0
+ORD10667,03-27-2025,C118,P005,Water Bottle,Home,East,2,349.0
+ORD11144,2024-12-31,C114,P002,Mechanical Keyboard,Electronics,South,10,2499.0
+ORD11127,01-10-2024,C111,P007,Ballpoint Pen (Pack of 10),Stationery,north,5,
+ORD10568,13/08/2024,C147,P007,Ballpoint Pen (Pack of 10),Stationery,South,5,120.0
+ORD10629,05-29-2025,C105,P004,Desk Lamp,Home,SOUTH,2,899.0
+ORD10632,09/09/2024,C144,P003,Notebook,Stationery, East ,10,60.0
+ORD10585,07/06/2024,C158,P008,USB-C Cable,Electronics, East ,2,299.0
+ORD10301,13/02/2025,C136,P006,Backpack,Accessories,SOUTH,1,1599.0
+ORD10131,07-31-2024,C108,P001,Wireless Mouse,Electronics, East ,1,799.0
+ORD10945,2024-06-28,C147,P008,USB-C Cable,Electronics,north,1,299.0
+ORD11136,02-07-2025,C119,P008,USB-C Cable,Electronics,SOUTH,1,299.0
+ORD10554,07-22-2024,C122,P005,Water Bottle,Home,North,3,349.0
+ORD10144,20/04/2024,C113,P005,Water Bottle,Home,North,3,349.0
+ORD10928,21/09/2024,C120,P001,Wireless Mouse,Electronics,East,1,799.0
+ORD11009,2024-12-11,C101,P004,Desk Lamp,Home,South,3,899.0
+ORD10028,19/10/2024,C116,P003,Notebook,Stationery,North,5,60.0
+ORD10029,2024-11-17,C103,P008,USB-C Cable,Electronics,South,1,299.0
+ORD10539,2024-09-26,C133,P004,Desk Lamp,Home,West,3,899.0
+ORD10645,2024-07-31,C115,P008,USB-C Cable,Electronics,north,1,299.0
+ORD11137,2025-02-16,C115,P004,Desk Lamp,Home,South,1,899.0
+ORD11058,05-09-2024,C123,P004,Desk Lamp,Home,West,5,899.0
+ORD11036,2024-12-18,C146,P005,Water Bottle,Home, East ,5,349.0
+ORD11178,2024-01-09,C141,P008,USB-C Cable,Electronics,SOUTH,2,299.0
+ORD10939,03-24-2024,C144,P001,Wireless Mouse,Electronics,West,1,799.0
+ORD10367,2025-04-18,C135,P003,Notebook,Stationery,West,1,60.0
+ORD10673,21/04/2025,C144,P003,Notebook,Stationery, East ,1,60.0
+ORD11019,02-28-2025,C141,P008,USB-C Cable,Electronics,South,3,299.0
+ORD10453,06-21-2025,C104,P008,USB-C Cable,Electronics,West,1,299.0
+ORD11083,05-26-2024,C116,P003,Notebook,Stationery,West,5,60.0
+ORD10099,2024-05-04,C118,P004,Desk Lamp,Home,north,2,899.0
+ORD10448,23/06/2024,C102,P002,Mechanical Keyboard,Electronics, East ,1,
+ORD10385,02-04-2025,C118,P003,Notebook,Stationery,East,5,60.0
+ORD10188,29/04/2025,C119,P001,Wireless Mouse,Electronics,North,2,799.0
+ORD10994,2024-07-30,C147,P002,Mechanical Keyboard,Electronics,north,1,2499.0
+ORD10305,03-24-2025,C133,P005,Water Bottle,Home,West,3,349.0
+ORD10088,03/01/2024,C115,P004,Desk Lamp,Home,SOUTH,2,899.0
+ORD11124,2024-01-23,C126,P008,USB-C Cable,Electronics,West,1,299.0
+ORD10655,07/12/2024,C120,P002,Mechanical Keyboard,Electronics,East,2,2499.0
+ORD10548,2025-03-10,C139,P005,Water Bottle,Home,East,2,349.0
+ORD10427,07-06-2024,C146,P002,Mechanical Keyboard,Electronics,South,10,2499.0
+ORD10139,08/08/2024,C154,P007,Ballpoint Pen (Pack of 10),Stationery, East ,1,120.0
+ORD10257,05-23-2024,C113,P001,Wireless Mouse,Electronics,West,5,799.0
+ORD10205,18/08/2024,C109,P007,Ballpoint Pen (Pack of 10),Stationery, East ,1,120.0
+ORD10937,2024-12-15,C117,P006,Backpack,Accessories, East ,2,1599.0
+ORD10935,02-08-2025,C134,P004,Desk Lamp,Home,North,2,899.0
+ORD10931,08/05/2024,C137,P004,Desk Lamp,Home,East,1,899.0
+ORD10178,2024-12-09,C159,P002,Mechanical Keyboard,Electronics,South,3,2499.0
+ORD10319,03/02/2024,C141,P004,Desk Lamp,Home,North,5,899.0
+ORD10310,05-16-2025,C129,P002,Mechanical Keyboard,Electronics,East,1,2499.0
+ORD11176,14/02/2025,C131,P008,USB-C Cable,Electronics,North,1,299.0
+ORD10771,04/01/2025,C132,P004,Desk Lamp,Home,East,10,899.0
+ORD11096,2025-02-19,C143,P003,Notebook,Stationery,West,10,60.0
+ORD11066,02-25-2024,C148,P004,Desk Lamp,Home,North,5,899.0
+ORD11087,15/08/2024,C114,P006,Backpack,Accessories,South,2,1599.0
+ORD10872,29/12/2024,C142,P002,Mechanical Keyboard,Electronics,West,5,2499.0
+ORD10364,31/07/2024,C126,P002,Mechanical Keyboard,Electronics,West,1,2499.0
+ORD10485,2024-03-25,C157,P006,Backpack,Accessories,West,10,1599.0
+ORD10033,2024-03-15,C142,P006,Backpack,Accessories,East,2,1599.0
+ORD10747,17/01/2024,C118,P001,Wireless Mouse,Electronics,South,5,799.0
+ORD10859,04/06/2025,C155,P003,Notebook,Stationery,East,1,60.0
+ORD10083,18/10/2024,C131,P005,Water Bottle,Home,SOUTH,,349.0
+ORD11109,12-18-2024,C106,P007,Ballpoint Pen (Pack of 10),Stationery,South,5,120.0
+ORD11091,01-14-2025,C117,P003,Notebook,Stationery,West,1,60.0
+ORD10147,08/08/2024,C140,P003,Notebook,Stationery,North,5,60.0
+ORD10278,2024-06-24,C135,P001,Wireless Mouse,Electronics,West,1,799.0
+ORD10089,2025-04-09,C118,P008,USB-C Cable,Electronics,East,10,299.0
+ORD11149,29/01/2025,C105,P002,Mechanical Keyboard,Electronics,SOUTH,5,2499.0
+ORD10903,03-28-2025,C156,P003,Notebook,Stationery,West,5,60.0
+ORD11154,2025-04-16,C155,P001,Wireless Mouse,Electronics,East,3,799.0
+ORD10359,31/08/2024,C119,P001,Wireless Mouse,Electronics, East ,5,799.0
+ORD10898,06-12-2025,C126,P007,Ballpoint Pen (Pack of 10),Stationery,South,2,120.0
+ORD10258,2024-11-24,C136,P005,Water Bottle,Home, East ,2,349.0
+ORD10751,2024-02-22,C132,P002,Mechanical Keyboard,Electronics,SOUTH,3,2499.0
+ORD10001,03-30-2024,C114,P002,Mechanical Keyboard,Electronics,SOUTH,1,2499.0
+ORD11141,2024-05-06,C134,P006,Backpack,Accessories,South,10,1599.0
+ORD11046,11/09/2024,C155,P007,Ballpoint Pen (Pack of 10),Stationery,North,1,120.0
+ORD10920,23/02/2025,C155,P008,USB-C Cable,Electronics,SOUTH,10,299.0
+ORD11183,2024-08-06,C123,P001,Wireless Mouse,Electronics,North,5,799.0
+ORD10706,2024-01-09,C111,P004,Desk Lamp,Home,SOUTH,,899.0
+ORD10745,03-11-2025,C130,P001,Wireless Mouse,Electronics,North,5,799.0
+ORD10127,07/06/2024,C144,P008,USB-C Cable,Electronics,SOUTH,3,299.0
+ORD10290,04/11/2024,C143,P002,Mechanical Keyboard,Electronics,north,2,2499.0
+ORD10223,08-21-2024,C141,P005,Water Bottle,Home,north,1,349.0
+ORD10042,02-25-2025,C147,P003,Notebook,Stationery,West,1,60.0
+ORD10829,06/03/2024,C105,P008,USB-C Cable,Electronics,North,1,299.0
+ORD10016,06-14-2024,C138,P002,Mechanical Keyboard,Electronics, East ,2,2499.0
+ORD10764,31/05/2024,C102,P006,Backpack,Accessories,South,1,1599.0
+ORD10067,2024-02-01,C149,P001,Wireless Mouse,Electronics,South,3,799.0
+ORD10607,2025-02-07,C132,P007,Ballpoint Pen (Pack of 10),Stationery, East ,10,120.0
+ORD10977,01-21-2025,C125,P004,Desk Lamp,Home,West,2,899.0
+ORD10311,06-25-2024,C107,P006,Backpack,Accessories,north,5,1599.0
+ORD10167,27/03/2024,C141,P002,Mechanical Keyboard,Electronics,East,1,2499.0
+ORD10986,2025-03-03,C154,P008,USB-C Cable,Electronics, East ,3,299.0
+ORD10297,02-22-2025,C144,P004,Desk Lamp,Home, East ,10,899.0
+ORD10536,09/06/2025,C118,P007,Ballpoint Pen (Pack of 10),Stationery,north,1,120.0
+ORD11025,2025-03-19,C110,P008,USB-C Cable,Electronics,East,1,299.0
+ORD10478,2024-09-18,C116,P007,Ballpoint Pen (Pack of 10),Stationery,West,1,120.0
+ORD11104,26/04/2025,,P007,Ballpoint Pen (Pack of 10),Stationery,West,1,120.0
+ORD11012,2024-11-19,C120,P002,Mechanical Keyboard,Electronics,South,2,2499.0
+ORD10009,19/11/2024,C103,P004,Desk Lamp,Home, East ,3,899.0
+ORD10680,03-12-2024,C128,P008,USB-C Cable,Electronics,north,3,299.0
+ORD10296,04-17-2025,C111,P002,Mechanical Keyboard,Electronics,north,2,2499.0
+ORD11057,03-04-2024,C124,P002,Mechanical Keyboard,Electronics,South,,2499.0
+ORD10677,11/06/2024,C137,P002,Mechanical Keyboard,Electronics,north,2,2499.0
+ORD10952,12-07-2024,C115,P006,Backpack,Accessories,South,2,1599.0
+ORD10754,05/03/2024,C132,P004,Desk Lamp,Home,East,3,899.0
+ORD10892,21/02/2024,C155,P001,Wireless Mouse,Electronics,South,2,799.0
+ORD10352,17/02/2024,C102,P002,Mechanical Keyboard,Electronics,SOUTH,,2499.0
+ORD11193,05-26-2025,C132,P006,Backpack,Accessories,East,1,1599.0
+ORD10594,07-02-2024,C112,P002,Mechanical Keyboard,Electronics,north,2,2499.0
+ORD10043,2025-04-26,C106,P004,Desk Lamp,Home,South,2,899.0
+ORD10927,2024-11-29,C143,P002,Mechanical Keyboard,Electronics,East,1,2499.0
+ORD10317,2025-06-07,C136,P004,Desk Lamp,Home,South,2,899.0
+ORD10737,2024-11-29,C137,P002,Mechanical Keyboard,Electronics,South,1,2499.0
+ORD10428,05/12/2024,C147,P006,Backpack,Accessories,South,1,1599.0
+ORD10604,20/03/2025,C149,P007,Ballpoint Pen (Pack of 10),Stationery, East ,1,120.0
+ORD10401,29/08/2024,C134,P001,Wireless Mouse,Electronics, East ,5,799.0
+ORD11079,05-17-2025,C118,P005,Water Bottle,Home,north,1,349.0
+ORD10358,10/01/2024,C122,P001,Wireless Mouse,Electronics,North,5,799.0
+ORD10788,2024-12-16,C156,P005,Water Bottle,Home,South,3,349.0
+ORD10180,24/06/2025,C153,P001,Wireless Mouse,Electronics,North,1,799.0
+ORD10540,01/07/2024,C152,P005,Water Bottle,Home,West,1,349.0
+ORD10461,15/12/2024,C106,P008,USB-C Cable,Electronics,SOUTH,3,299.0
+ORD10558,06/04/2025,C123,P007,Ballpoint Pen (Pack of 10),Stationery,West,2,120.0
+ORD10281,05-27-2024,C120,P005,Water Bottle,Home,South,1,
+ORD10111,2024-11-02,C145,P002,Mechanical Keyboard,Electronics,North,5,2499.0
+ORD10387,03-31-2024,C122,P003,Notebook,Stationery,SOUTH,3,60.0
+ORD10765,28/05/2024,C158,P008,USB-C Cable,Electronics,north,1,
+ORD10092,20/05/2025,C125,P002,Mechanical Keyboard,Electronics,SOUTH,10,2499.0
+ORD11159,02-02-2024,C100,P006,Backpack,Accessories, East ,10,1599.0
+ORD11053,08-13-2024,C120,P007,Ballpoint Pen (Pack of 10),Stationery,South,1,120.0
+ORD10778,21/10/2024,C140,P001,Wireless Mouse,Electronics,South,1,799.0
+ORD10807,2024-04-08,C120,P001,Wireless Mouse,Electronics,West,1,799.0
+ORD11041,01-31-2024,C124,P002,Mechanical Keyboard,Electronics,North,1,2499.0
+ORD10032,07-28-2024,C136,P001,Wireless Mouse,Electronics,West,1,799.0
+ORD10510,05-08-2025,C122,P005,Water Bottle,Home,South,5,349.0
+ORD11128,2024-06-24,C118,P008,USB-C Cable,Electronics,East,2,299.0
+ORD10700,26/02/2025,C152,P006,Backpack,Accessories,South,1,1599.0
+ORD10865,2024-08-01,C149,P007,Ballpoint Pen (Pack of 10),Stationery,South,2,120.0
+ORD10421,16/10/2024,C142,P007,Ballpoint Pen (Pack of 10),Stationery,North,1,120.0
+ORD10891,14/12/2024,C107,P006,Backpack,Accessories,North,5,1599.0
+ORD10694,04-25-2025,C100,P005,Water Bottle,Home,East,1,349.0
+ORD10755,26/10/2024,C153,P006,Backpack,Accessories,West,10,1599.0
+ORD10901,29/10/2024,C151,P003,Notebook,Stationery,SOUTH,1,60.0
+ORD10116,10-29-2024,C106,P005,Water Bottle,Home,West,2,349.0
+ORD10496,13/05/2025,C116,P008,USB-C Cable,Electronics,East,1,299.0
+ORD10719,14/07/2024,C135,P008,USB-C Cable,Electronics,SOUTH,2,299.0
+ORD10531,14/06/2025,C140,P005,Water Bottle,Home, East ,,349.0
+ORD10776,25/01/2025,C158,P003,Notebook,Stationery,SOUTH,10,60.0
+ORD10968,12-13-2024,C114,P001,Wireless Mouse,Electronics,South,2,799.0
+ORD10863,2024-05-12,C128,P001,Wireless Mouse,Electronics,North,3,799.0
+ORD11023,2024-07-21,C146,P004,Desk Lamp,Home,north,2,899.0
+ORD10470,03-03-2025,C122,P003,Notebook,Stationery,SOUTH,3,60.0
+ORD10374,29/05/2025,C130,P001,Wireless Mouse,Electronics, East ,5,799.0
+ORD11100,09/05/2025,C149,P006,Backpack,Accessories, East ,2,1599.0
+ORD10499,22/03/2025,C150,P007,Ballpoint Pen (Pack of 10),Stationery,North,1,120.0
+ORD10767,04-25-2024,C158,P005,Water Bottle,Home, East ,1,349.0
+ORD10559,2024-03-22,C146,P003,Notebook,Stationery, East ,1,60.0
+ORD10360,16/06/2025,C105,P008,USB-C Cable,Electronics,South,1,299.0
+ORD11112,2025-03-15,C116,P004,Desk Lamp,Home, East ,2,899.0
+ORD11031,29/01/2025,C140,P005,Water Bottle,Home,north,3,349.0
+ORD10344,05/06/2024,C105,P005,Water Bottle,Home,West,5,349.0
+ORD10910,2024-04-10,C112,P004,Desk Lamp,Home,East,1,899.0
+ORD10103,11-01-2024,C132,P005,Water Bottle,Home,East,,349.0
+ORD10900,02-07-2024,C110,P006,Backpack,Accessories,West,3,1599.0
+ORD11075,2025-05-15,C101,P002,Mechanical Keyboard,Electronics,West,1,2499.0
+ORD10172,10-18-2024,C146,P008,USB-C Cable,Electronics,West,1,299.0
+ORD10953,2024-05-07,C128,P004,Desk Lamp,Home, East ,1,899.0
+ORD10538,08-13-2024,C104,P008,USB-C Cable,Electronics,West,1,299.0
+ORD10234,2024-05-20,C145,P004,Desk Lamp,Home,North,1,899.0
+ORD11043,29/09/2024,C100,P001,Wireless Mouse,Electronics,South,1,799.0
+ORD11030,17/07/2024,C107,P002,Mechanical Keyboard,Electronics,North,5,2499.0
+ORD10018,2024-05-08,C105,P001,Wireless Mouse,Electronics,north,2,799.0
+ORD10047,28/04/2024,C120,P002,Mechanical Keyboard,Electronics,East,5,2499.0
+ORD10315,18/05/2025,C135,P008,USB-C Cable,Electronics,South,1,299.0
+ORD10484,01-26-2024,C124,P006,Backpack,Accessories, East ,5,1599.0
+ORD10254,2024-08-23,C134,P001,Wireless Mouse,Electronics,West,2,799.0
+ORD10501,20/07/2024,C153,P002,Mechanical Keyboard,Electronics,SOUTH,1,2499.0
+ORD10002,07-22-2024,C114,P007,Ballpoint Pen (Pack of 10),Stationery,North,1,120.0
+ORD10897,2024-09-08,C148,P003,Notebook,Stationery,East,1,60.0
+ORD10697,2024-09-15,C132,P001,Wireless Mouse,Electronics,West,2,799.0
+ORD10789,20/08/2024,C114,P005,Water Bottle,Home,SOUTH,1,349.0
+ORD10760,31/03/2025,C141,P006,Backpack,Accessories,north,5,1599.0
+ORD10010,26/05/2025,C136,P005,Water Bottle,Home,South,1,349.0
+ORD10708,08-10-2024,C103,P004,Desk Lamp,Home,North,1,899.0
+ORD10079,12-26-2024,C127,P006,Backpack,Accessories,north,10,1599.0
+ORD11074,11/04/2024,C144,P003,Notebook,Stationery,West,5,60.0
+ORD10182,27/05/2024,C140,P002,Mechanical Keyboard,Electronics,north,10,2499.0
+ORD10998,18/03/2025,C154,P005,Water Bottle,Home,north,5,349.0
+ORD11063,05-14-2025,C159,P004,Desk Lamp,Home,SOUTH,2,899.0
+ORD10439,08/02/2024,C132,P003,Notebook,Stationery,SOUTH,2,60.0
+ORD10486,2025-03-10,C142,P003,Notebook,Stationery,SOUTH,1,60.0
+ORD10683,03-21-2025,C158,P004,Desk Lamp,Home,East,3,899.0
+ORD10849,16/05/2024,C141,P008,USB-C Cable,Electronics,East,,299.0
+ORD10146,2024-01-07,C148,P005,Water Bottle,Home,South,1,349.0
+ORD10467,17/12/2024,C148,P007,Ballpoint Pen (Pack of 10),Stationery,north,5,120.0
+ORD10341,04/01/2025,C133,P004,Desk Lamp,Home,SOUTH,,899.0
+ORD10796,03-26-2025,C130,P002,Mechanical Keyboard,Electronics,north,2,2499.0
+ORD11101,2025-06-11,C136,P005,Water Bottle,Home,North,2,349.0
+ORD10975,05-09-2025,C111,P007,Ballpoint Pen (Pack of 10),Stationery,West,3,120.0
+ORD10752,03-09-2024,C123,P007,Ballpoint Pen (Pack of 10),Stationery,West,3,120.0
+ORD10323,05-09-2024,C158,P002,Mechanical Keyboard,Electronics, East ,1,2499.0
+ORD10899,2024-03-12,C100,P006,Backpack,Accessories,West,1,1599.0
+ORD10969,20/05/2024,C153,P004,Desk Lamp,Home,South,1,899.0
+ORD10906,04-23-2024,C119,P001,Wireless Mouse,Electronics,South,2,799.0
+ORD11110,09/01/2024,C121,P001,Wireless Mouse,Electronics,North,2,799.0
+ORD10489,05-01-2024,C127,P007,Ballpoint Pen (Pack of 10),Stationery,West,5,120.0
+ORD10638,25/07/2024,C129,P007,Ballpoint Pen (Pack of 10),Stationery,West,3,120.0
+ORD10516,02-24-2025,C130,P005,Water Bottle,Home,South,1,349.0
+ORD10190,10/07/2024,C157,P006,Backpack,Accessories,West,5,1599.0
+ORD10097,01-02-2024,C149,P006,Backpack,Accessories,East,2,1599.0
+ORD10004,09/04/2024,C148,P007,Ballpoint Pen (Pack of 10),Stationery,East,3,120.0
+ORD10720,2024-07-13,C131,P007,Ballpoint Pen (Pack of 10),Stationery,SOUTH,1,120.0
+ORD10611,2024-11-08,C120,P007,Ballpoint Pen (Pack of 10),Stationery,East,5,120.0
+ORD11161,05-08-2024,C117,P005,Water Bottle,Home,West,2,349.0
+ORD10886,12-13-2024,C132,P004,Desk Lamp,Home,East,10,899.0
+ORD10054,15/03/2024,C101,P005,Water Bottle,Home, East ,2,349.0
+ORD10209,19/02/2025,C141,P001,Wireless Mouse,Electronics,SOUTH,10,799.0
+ORD11005,2024-10-28,C153,P008,USB-C Cable,Electronics, East ,2,
+ORD10861,18/04/2024,C143,P002,Mechanical Keyboard,Electronics,North,3,2499.0
+ORD10508,2024-11-27,C156,P006,Backpack,Accessories,West,5,1599.0
+ORD10275,2024-07-02,C143,P005,Water Bottle,Home,north,1,349.0
+ORD10709,2024-07-08,C108,P002,Mechanical Keyboard,Electronics,North,1,2499.0
+ORD10226,03-04-2024,C139,P007,Ballpoint Pen (Pack of 10),Stationery,West,2,120.0
+ORD10738,2024-08-13,C147,P002,Mechanical Keyboard,Electronics,South,3,2499.0
+ORD10955,23/02/2024,C104,P001,Wireless Mouse,Electronics,north,2,799.0
+ORD10402,06-13-2025,C145,P005,Water Bottle,Home,West,1,349.0
+ORD10415,16/01/2025,C159,P006,Backpack,Accessories,north,10,1599.0
+ORD10717,02/01/2025,C152,P004,Desk Lamp,Home,West,1,899.0
+ORD10819,07/08/2024,C140,P005,Water Bottle,Home,West,3,349.0
+ORD10950,2024-09-12,C144,P002,Mechanical Keyboard,Electronics,SOUTH,1,2499.0
+ORD10759,06-16-2025,C155,P001,Wireless Mouse,Electronics,South,2,799.0
+ORD10104,21/01/2025,C122,P008,USB-C Cable,Electronics,West,1,299.0
+ORD10545,09/03/2025,C136,P003,Notebook,Stationery,West,2,60.0
+ORD10068,11/08/2024,C108,P004,Desk Lamp,Home,north,1,899.0
+ORD10245,04-27-2025,C138,P003,Notebook,Stationery,South,10,60.0
+ORD10273,05-09-2025,C113,P004,Desk Lamp,Home,SOUTH,1,899.0
+ORD11123,21/12/2024,C135,P003,Notebook,Stationery,South,1,60.0
+ORD10037,2024-02-22,C154,P004,Desk Lamp,Home,South,3,899.0
+ORD11022,06-26-2024,C109,P008,USB-C Cable,Electronics,South,1,299.0
+ORD10118,07-13-2024,C138,P008,USB-C Cable,Electronics, East ,2,299.0
+ORD10823,23/04/2025,C155,P003,Notebook,Stationery,SOUTH,1,60.0
+ORD10912,05-25-2025,C149,P006,Backpack,Accessories,north,5,1599.0
+ORD10255,02-02-2024,C159,P008,USB-C Cable,Electronics,South,3,299.0
+ORD10662,03-30-2025,C102,P005,Water Bottle,Home,North,1,349.0
+ORD11177,02-27-2025,C139,P003,Notebook,Stationery,East,10,60.0
+ORD10698,06-03-2024,C147,P005,Water Bottle,Home, East ,2,349.0
+ORD10112,02-25-2025,C122,P001,Wireless Mouse,Electronics, East ,3,799.0
+ORD10444,07-31-2024,C110,P004,Desk Lamp,Home,SOUTH,3,899.0
+ORD10532,06/02/2024,C133,P004,Desk Lamp,Home, East ,1,899.0
+ORD10951,01-25-2024,C140,P003,Notebook,Stationery,East,3,60.0
+ORD10623,03/12/2024,C127,P004,Desk Lamp,Home,South,5,899.0
+ORD10543,05-19-2025,C158,P006,Backpack,Accessories, East ,1,1599.0
+ORD10283,18/03/2024,C122,P003,Notebook,Stationery,north,1,60.0
+ORD11170,2024-08-25,C129,P001,Wireless Mouse,Electronics,South,2,799.0
+ORD10181,2025-04-13,C103,P002,Mechanical Keyboard,Electronics,South,2,2499.0
+ORD10985,04-24-2025,C147,P003,Notebook,Stationery,South,5,60.0
+ORD10194,2024-06-12,C123,P001,Wireless Mouse,Electronics,SOUTH,1,799.0
+ORD10302,14/08/2024,C114,P007,Ballpoint Pen (Pack of 10),Stationery,North,1,120.0
+ORD10199,2025-03-31,C104,P008,USB-C Cable,Electronics,North,2,299.0
+ORD10433,05-12-2024,C131,P004,Desk Lamp,Home,north,1,899.0
+ORD10750,07-31-2024,C102,P002,Mechanical Keyboard,Electronics,SOUTH,5,2499.0
+ORD10392,05/04/2024,C104,P006,Backpack,Accessories,West,1,1599.0
+ORD10665,02-15-2024,C133,P001,Wireless Mouse,Electronics,West,10,799.0
+ORD11015,16/05/2024,C143,P002,Mechanical Keyboard,Electronics,SOUTH,3,2499.0
+ORD10101,09/05/2025,C118,P002,Mechanical Keyboard,Electronics,West,1,2499.0
+ORD10379,28/06/2024,C156,P003,Notebook,Stationery, East ,2,60.0
+ORD10280,03-17-2024,C136,P004,Desk Lamp,Home, East ,2,899.0
+ORD10452,13/05/2024,C149,P008,USB-C Cable,Electronics,South,10,299.0
+ORD10055,2024-01-06,C131,P007,Ballpoint Pen (Pack of 10),Stationery,SOUTH,2,120.0
+ORD10342,2025-04-27,C126,P003,Notebook,Stationery, East ,5,60.0
+ORD10521,08/05/2025,C133,P007,Ballpoint Pen (Pack of 10),Stationery, East ,3,120.0
+ORD10783,26/11/2024,C148,P002,Mechanical Keyboard,Electronics, East ,2,2499.0
+ORD10515,01-20-2024,C125,P003,Notebook,Stationery,South,2,60.0
+ORD10407,05-12-2025,C122,P002,Mechanical Keyboard,Electronics, East ,2,2499.0
+ORD10155,2025-06-20,C106,P008,USB-C Cable,Electronics,North,3,299.0
+ORD10972,07-12-2024,C140,P006,Backpack,Accessories,north,3,1599.0
+ORD10442,20/05/2024,C142,P001,Wireless Mouse,Electronics,West,2,799.0
+ORD10363,2024-04-21,C104,P006,Backpack,Accessories,West,3,1599.0
+ORD10087,2024-04-11,C127,P008,USB-C Cable,Electronics,East,10,299.0
+ORD11163,01-15-2025,C125,P008,USB-C Cable,Electronics,East,10,299.0
+ORD10122,02-10-2025,C109,P006,Backpack,Accessories,West,1,1599.0
+ORD10272,2025-02-26,C152,P001,Wireless Mouse,Electronics, East ,1,799.0
+ORD10361,2025-02-07,C106,P006,Backpack,Accessories,SOUTH,10,1599.0
+ORD11088,2025-05-16,C156,P002,Mechanical Keyboard,Electronics,South,1,2499.0
+ORD10544,08/10/2024,C139,P001,Wireless Mouse,Electronics, East ,1,799.0
+ORD10993,2025-02-04,C110,P008,USB-C Cable,Electronics,East,1,299.0
+ORD10488,21/08/2024,C111,P006,Backpack,Accessories,North,1,1599.0
+ORD10942,2025-01-01,C101,P004,Desk Lamp,Home,North,10,899.0
+ORD10274,10-08-2024,C126,P008,USB-C Cable,Electronics,North,1,
+ORD11187,23/03/2025,C134,P004,Desk Lamp,Home,West,3,899.0
+ORD11185,08-07-2024,C145,P005,Water Bottle,Home,North,5,349.0
+ORD10976,2024-02-07,C140,P008,USB-C Cable,Electronics,East,10,299.0
+ORD11051,2025-04-23,C153,P003,Notebook,Stationery, East ,10,60.0
+ORD10113,05-24-2025,C155,P003,Notebook,Stationery,South,1,60.0
+ORD10763,27/03/2025,C102,P003,Notebook,Stationery,South,1,60.0
+ORD10110,08-20-2024,C140,P008,USB-C Cable,Electronics,north,1,299.0
+ORD10989,12-04-2024,C150,P005,Water Bottle,Home,north,3,349.0
+ORD11140,16/06/2024,C148,P006,Backpack,Accessories,South,1,1599.0
+ORD10105,14/02/2024,C124,P006,Backpack,Accessories,SOUTH,2,1599.0
+ORD10664,2024-05-15,C152,P006,Backpack,Accessories, East ,1,1599.0
+ORD11063,05-14-2025,C159,P004,Desk Lamp,Home,SOUTH,2,899.0
+ORD10315,18/05/2025,C135,P008,USB-C Cable,Electronics,South,1,299.0
+ORD11125,07-13-2024,C136,P005,Water Bottle,Home,East,1,349.0
+ORD10169,2025-05-12,C111,P007,Ballpoint Pen (Pack of 10),Stationery,North,3,120.0
+ORD10434,07-23-2024,C130,P007,Ballpoint Pen (Pack of 10),Stationery,West,5,120.0
+ORD10285,2024-10-29,C142,P007,Ballpoint Pen (Pack of 10),Stationery,South,5,120.0
+ORD10071,12/02/2024,C154,P004,Desk Lamp,Home,SOUTH,1,899.0
+ORD10843,2024-08-17,C125,P004,Desk Lamp,Home,West,1,899.0
+ORD10963,04-23-2025,C112,P004,Desk Lamp,Home, East ,2,899.0
+ORD10799,11-15-2024,C124,P001,Wireless Mouse,Electronics,East,1,799.0
+ORD10208,03-02-2025,C116,P002,Mechanical Keyboard,Electronics,SOUTH,1,2499.0
+ORD10526,12-18-2024,C135,P007,Ballpoint Pen (Pack of 10),Stationery,South,10,120.0
+ORD10636,02-25-2024,C129,P007,Ballpoint Pen (Pack of 10),Stationery, East ,2,120.0
+ORD11143,01-28-2025,C122,P001,Wireless Mouse,Electronics,West,2,799.0
+ORD10844,20/02/2024,C112,P001,Wireless Mouse,Electronics,North,2,799.0
+ORD10373,09-12-2024,C112,P002,Mechanical Keyboard,Electronics,West,2,2499.0
+ORD10225,2025-03-04,C107,P004,Desk Lamp,Home,north,1,899.0
+ORD10134,06/03/2024,C108,P006,Backpack,Accessories,South,1,1599.0
+ORD10109,11-20-2024,C143,P007,Ballpoint Pen (Pack of 10),Stationery, East ,1,120.0
+ORD10517,04-09-2025,C116,P003,Notebook,Stationery,north,1,60.0
+ORD10158,20/05/2025,C148,P005,Water Bottle,Home,South,2,349.0
+ORD10672,21/03/2024,C145,P006,Backpack,Accessories,East,2,1599.0
+ORD10465,03-19-2025,,P008,USB-C Cable,Electronics,West,1,299.0
+ORD10726,15/02/2025,C121,P004,Desk Lamp,Home, East ,1,899.0
+ORD10320,2024-08-30,C128,P005,Water Bottle,Home, East ,3,349.0
+ORD10779,03-09-2024,C101,P003,Notebook,Stationery,SOUTH,10,60.0
+ORD10959,2024-05-20,C146,P003,Notebook,Stationery,East,2,60.0
+ORD10527,2024-06-14,C107,P007,Ballpoint Pen (Pack of 10),Stationery, East ,1,120.0
+ORD10881,2025-02-05,C115,P008,USB-C Cable,Electronics, East ,1,299.0
+ORD10780,02/05/2024,C116,P006,Backpack,Accessories,north,10,1599.0
+ORD10605,2025-01-26,C138,P002,Mechanical Keyboard,Electronics,SOUTH,2,2499.0
+ORD10834,02-05-2024,C152,P003,Notebook,Stationery,West,3,60.0
+ORD10214,2025-05-24,C132,P006,Backpack,Accessories, East ,2,1599.0
+ORD10349,31/01/2024,C117,P006,Backpack,Accessories,SOUTH,1,1599.0
+ORD10936,31/05/2025,C117,P002,Mechanical Keyboard,Electronics,SOUTH,1,2499.0
+ORD10500,08/11/2024,C156,P006,Backpack,Accessories,SOUTH,1,1599.0
+ORD10193,21/03/2025,C155,P008,USB-C Cable,Electronics,West,3,299.0
+ORD11116,14/10/2024,C103,P008,USB-C Cable,Electronics,north,1,299.0
+ORD10839,30/11/2024,C116,P007,Ballpoint Pen (Pack of 10),Stationery, East ,1,120.0
+ORD10480,2025-06-22,C122,P005,Water Bottle,Home, East ,10,349.0
+ORD10222,22/04/2024,C130,P006,Backpack,Accessories,SOUTH,10,1599.0
+ORD10687,28/01/2025,C111,P007,Ballpoint Pen (Pack of 10),Stationery,north,5,120.0
+ORD10014,2024-12-14,C143,P005,Water Bottle,Home,SOUTH,1,349.0
+ORD10218,2024-05-01,C152,P007,Ballpoint Pen (Pack of 10),Stationery, East ,10,120.0
+ORD11055,01-25-2025,C138,P006,Backpack,Accessories,north,2,1599.0
+ORD10507,07-30-2024,C104,P001,Wireless Mouse,Electronics, East ,2,799.0
+ORD10909,01-21-2025,C145,P005,Water Bottle,Home,SOUTH,2,349.0
+ORD10080,2024-07-08,C107,P008,USB-C Cable,Electronics,East,2,299.0
+ORD10712,2025-02-06,C131,P005,Water Bottle,Home,South,2,349.0
+ORD11027,2025-05-07,C119,P003,Notebook,Stationery,East,1,60.0
+ORD10753,08-02-2024,C107,P004,Desk Lamp,Home,East,1,899.0
+ORD10663,20/06/2025,C121,P001,Wireless Mouse,Electronics,north,10,799.0
+ORD10676,19/04/2024,C132,P005,Water Bottle,Home,north,3,349.0
+ORD10249,11-11-2024,C129,P001,Wireless Mouse,Electronics,South,10,799.0
+ORD10856,2025-03-26,C131,P006,Backpack,Accessories,South,5,1599.0
+ORD10572,2024-06-03,C128,P002,Mechanical Keyboard,Electronics,East,2,2499.0
+ORD10362,02-06-2025,C115,P001,Wireless Mouse,Electronics,SOUTH,5,799.0
+ORD10085,2024-11-07,C143,P007,Ballpoint Pen (Pack of 10),Stationery,North,10,120.0
+ORD10729,2024-06-10,C154,P004,Desk Lamp,Home,South,1,899.0
+ORD10304,25/05/2024,C105,P002,Mechanical Keyboard,Electronics,West,2,2499.0
+ORD11070,10/02/2025,C125,P006,Backpack,Accessories,South,5,1599.0
+ORD10908,27/08/2024,C115,P005,Water Bottle,Home,West,1,349.0
+ORD10095,13/06/2024,C126,P007,Ballpoint Pen (Pack of 10),Stationery,North,10,120.0
+ORD11175,29/04/2025,C145,P006,Backpack,Accessories,North,3,1599.0
+ORD10495,02-25-2024,C116,P003,Notebook,Stationery,South,1,60.0
+ORD10749,01-02-2024,C123,P003,Notebook,Stationery,South,5,60.0
+ORD10792,05-06-2024,C142,P002,Mechanical Keyboard,Electronics,North,2,
+ORD11132,04-18-2024,C117,P001,Wireless Mouse,Electronics,South,3,799.0
+ORD10288,2024-01-27,C135,P003,Notebook,Stationery,South,1,60.0
+ORD10502,02-18-2025,C140,P002,Mechanical Keyboard,Electronics,North,1,2499.0
+ORD10678,03-21-2025,C144,P007,Ballpoint Pen (Pack of 10),Stationery,East,1,120.0
+ORD10490,2025-05-29,C102,P001,Wireless Mouse,Electronics, East ,1,799.0
+ORD10592,02-29-2024,C156,P008,USB-C Cable,Electronics,East,1,299.0
+ORD10247,2024-06-02,C153,P006,Backpack,Accessories,north,1,1599.0
+ORD10980,18/03/2024,C111,P008,USB-C Cable,Electronics,East,3,299.0
+ORD10535,2024-09-24,C129,P005,Water Bottle,Home,north,2,349.0
+ORD10126,18/05/2024,C107,P001,Wireless Mouse,Electronics,East,1,799.0
+ORD10685,2025-01-02,C100,P001,Wireless Mouse,Electronics,north,3,799.0
+ORD10458,2024-01-19,C128,P008,USB-C Cable,Electronics,North,10,299.0
+ORD11039,22/04/2024,C112,P003,Notebook,Stationery,South,3,60.0
+ORD10424,04/03/2025,C131,P006,Backpack,Accessories,SOUTH,1,1599.0
+ORD10871,02-16-2024,C136,P005,Water Bottle,Home,north,2,349.0
+ORD10599,2024-11-05,C118,P007,Ballpoint Pen (Pack of 10),Stationery,SOUTH,1,120.0
+ORD10965,05-07-2025,C114,P004,Desk Lamp,Home,SOUTH,1,899.0
+ORD10152,01-24-2025,C131,P005,Water Bottle,Home,East,2,349.0
+ORD10990,21/04/2024,C104,P007,Ballpoint Pen (Pack of 10),Stationery,South,5,120.0
+ORD10327,04/08/2024,C134,P008,USB-C Cable,Electronics, East ,3,299.0
+ORD10130,08-05-2024,C154,P007,Ballpoint Pen (Pack of 10),Stationery,South,2,120.0
+ORD11008,2025-01-21,C103,P002,Mechanical Keyboard,Electronics,SOUTH,5,2499.0
+ORD10472,2024-05-29,C110,P001,Wireless Mouse,Electronics,East,2,799.0
+ORD10598,08/04/2025,C159,P004,Desk Lamp,Home,West,2,899.0
+ORD10142,12-03-2024,C151,P007,Ballpoint Pen (Pack of 10),Stationery,SOUTH,1,120.0
+ORD10929,31/05/2025,C138,P002,Mechanical Keyboard,Electronics,South,1,2499.0
+ORD10716,03-12-2024,C154,P001,Wireless Mouse,Electronics,West,10,799.0
+ORD10277,03-23-2024,C144,P006,Backpack,Accessories,West,5,1599.0
+ORD10389,19/05/2025,C126,P001,Wireless Mouse,Electronics,West,1,799.0
+ORD10925,24/06/2025,C121,P001,Wireless Mouse,Electronics, East ,10,799.0
+ORD10811,05-17-2025,C131,P007,Ballpoint Pen (Pack of 10),Stationery,East,1,120.0
+ORD11092,29/05/2025,C128,P004,Desk Lamp,Home,SOUTH,5,899.0
+ORD10919,2024-05-15,C121,P008,USB-C Cable,Electronics,north,2,299.0
+ORD10338,09-11-2024,C108,P007,Ballpoint Pen (Pack of 10),Stationery,West,3,120.0
+ORD10271,2025-05-15,C150,P008,USB-C Cable,Electronics,West,10,299.0
+ORD10077,05-02-2025,C126,P001,Wireless Mouse,Electronics,North,2,799.0
+ORD10312,01-17-2025,C107,P005,Water Bottle,Home,SOUTH,1,349.0
+ORD10050,01-23-2025,C118,P005,Water Bottle,Home,East,5,349.0
+ORD10114,21/04/2025,C129,P003,Notebook,Stationery,West,,60.0
+ORD11142,2024-01-02,C132,P001,Wireless Mouse,Electronics,north,1,799.0
+ORD10804,13/02/2025,C137,P008,USB-C Cable,Electronics, East ,2,299.0
+ORD10905,2024-06-12,C135,P003,Notebook,Stationery,South,2,60.0
+ORD10266,25/11/2024,C113,P008,USB-C Cable,Electronics,SOUTH,2,299.0
+ORD10054,15/03/2024,C101,P005,Water Bottle,Home, East ,2,349.0
+ORD10889,2024-02-18,C131,P008,USB-C Cable,Electronics, East ,1,299.0
+ORD10948,02-14-2024,C133,P007,Ballpoint Pen (Pack of 10),Stationery,East,5,120.0
+ORD10006,2024-10-23,C104,P005,Water Bottle,Home,north,3,349.0
+ORD10551,19/11/2024,C157,P001,Wireless Mouse,Electronics,West,1,799.0
+ORD10836,18/09/2024,,P004,Desk Lamp,Home,West,10,899.0
+ORD10378,12-26-2024,C122,P004,Desk Lamp,Home, East ,3,899.0
+ORD10832,22/02/2025,C111,P004,Desk Lamp,Home,South,5,899.0
+ORD11192,15/01/2024,C112,P007,Ballpoint Pen (Pack of 10),Stationery,East,2,120.0
+ORD10932,01-17-2025,C132,P007,Ballpoint Pen (Pack of 10),Stationery,North,10,120.0
+ORD10196,05-20-2024,C123,P001,Wireless Mouse,Electronics,SOUTH,1,799.0
+ORD10091,22/10/2024,C104,P004,Desk Lamp,Home,East,1,899.0
+ORD10175,2025-06-12,C155,P003,Notebook,Stationery,North,2,60.0
+ORD10232,10-04-2024,C147,P002,Mechanical Keyboard,Electronics,West,3,2499.0
+ORD10447,16/11/2024,C155,P008,USB-C Cable,Electronics,North,1,299.0
+ORD10742,2024-08-23,C139,P005,Water Bottle,Home, East ,1,349.0
+ORD10705,09-04-2024,C141,P005,Water Bottle,Home, East ,2,349.0
+ORD10883,2025-05-14,C132,P005,Water Bottle,Home,West,1,349.0
+ORD10331,2024-06-18,C105,P005,Water Bottle,Home,SOUTH,1,349.0
+ORD10108,28/09/2024,C109,P003,Notebook,Stationery, East ,5,60.0
+ORD10143,22/02/2024,C148,P002,Mechanical Keyboard,Electronics,East,5,2499.0
+ORD11121,2024-07-14,C147,P007,Ballpoint Pen (Pack of 10),Stationery,North,1,120.0
+ORD10846,29/09/2024,C107,P007,Ballpoint Pen (Pack of 10),Stationery, East ,10,120.0
+ORD10956,11/01/2024,C126,P007,Ballpoint Pen (Pack of 10),Stationery,North,5,120.0
+ORD10230,07/10/2024,C135,P004,Desk Lamp,Home,East,10,899.0
+ORD10030,2024-03-23,C133,P001,Wireless Mouse,Electronics,north,10,799.0
+ORD11164,2024-12-09,C104,P007,Ballpoint Pen (Pack of 10),Stationery,East,2,120.0
+ORD10633,06-21-2025,C124,P007,Ballpoint Pen (Pack of 10),Stationery,north,1,120.0
+ORD11173,11-12-2024,C131,P004,Desk Lamp,Home,South,,899.0
+ORD11024,25/07/2024,C118,P007,Ballpoint Pen (Pack of 10),Stationery,north,1,120.0
+ORD10125,2024-04-29,C158,P004,Desk Lamp,Home,SOUTH,1,899.0
+ORD10933,04-20-2025,C158,P003,Notebook,Stationery,north,2,60.0
+ORD10657,09/12/2024,C129,P001,Wireless Mouse,Electronics,West,1,799.0
+ORD10870,05-10-2024,C158,P002,Mechanical Keyboard,Electronics,West,2,2499.0
+ORD10958,07-17-2024,C138,P006,Backpack,Accessories,North,2,1599.0
+ORD10466,11-25-2024,C146,P008,USB-C Cable,Electronics,SOUTH,1,299.0
+ORD11094,2024-04-05,C105,P007,Ballpoint Pen (Pack of 10),Stationery, East ,3,120.0
+ORD10306,12-17-2024,C151,P008,USB-C Cable,Electronics,North,3,299.0
+ORD10403,2024-05-09,C110,P003,Notebook,Stationery, East ,1,60.0
+ORD10049,11-03-2024,C139,P007,Ballpoint Pen (Pack of 10),Stationery,SOUTH,1,120.0
+ORD10628,08-24-2024,C139,P002,Mechanical Keyboard,Electronics,South,1,2499.0
+ORD11148,2025-05-04,C128,P003,Notebook,Stationery,East,1,60.0
+ORD10321,03-01-2024,C150,P006,Backpack,Accessories,South,5,1599.0
+ORD10794,2024-03-10,C149,P006,Backpack,Accessories,South,3,1599.0
+ORD11026,11-03-2024,C154,P008,USB-C Cable,Electronics, East ,1,299.0
+ORD10082,2024-02-16,C100,P005,Water Bottle,Home,East,2,349.0
+ORD11068,31/05/2024,C123,P004,Desk Lamp,Home,SOUTH,2,899.0
+ORD11085,2024-09-10,C150,P003,Notebook,Stationery, East ,5,60.0
+ORD10772,04-01-2025,C100,P003,Notebook,Stationery,East,5,60.0
+ORD11122,07-25-2024,C139,P008,USB-C Cable,Electronics,North,1,299.0
+ORD11010,15/02/2024,C153,P002,Mechanical Keyboard,Electronics,North,2,2499.0
+ORD10309,03-05-2024,C113,P007,Ballpoint Pen (Pack of 10),Stationery,North,5,120.0
+ORD11147,2024-03-19,C131,P005,Water Bottle,Home,North,3,349.0
+ORD11146,11-04-2024,C127,P007,Ballpoint Pen (Pack of 10),Stationery,north,3,120.0
+ORD11014,24/06/2024,C138,P002,Mechanical Keyboard,Electronics,West,2,2499.0
+ORD10850,04-07-2024,C127,P007,Ballpoint Pen (Pack of 10),Stationery,SOUTH,2,120.0
+ORD10098,2025-03-28,C123,P008,USB-C Cable,Electronics,North,5,299.0
+ORD10482,05-01-2025,C113,P004,Desk Lamp,Home,East,3,899.0
+ORD10072,2025-05-16,C121,P007,Ballpoint Pen (Pack of 10),Stationery,North,3,
+ORD10017,2024-11-10,,P001,Wireless Mouse,Electronics,West,3,799.0
+ORD11052,2024-04-01,C115,P008,USB-C Cable,Electronics,West,1,299.0
+ORD10346,2025-03-20,C154,P002,Mechanical Keyboard,Electronics,SOUTH,2,2499.0
+ORD10041,2024-06-07,C149,P004,Desk Lamp,Home,SOUTH,2,899.0
+ORD10541,13/07/2024,C117,P006,Backpack,Accessories,South,3,1599.0
+ORD11157,2025-03-02,C104,P003,Notebook,Stationery,South,3,
+ORD10547,2024-09-22,C124,P006,Backpack,Accessories,North,1,1599.0
+ORD10918,15/02/2024,C100,P004,Desk Lamp,Home, East ,1,899.0
+ORD10038,2024-09-25,,P007,Ballpoint Pen (Pack of 10),Stationery,North,2,120.0
+ORD10413,2024-01-30,C125,P003,Notebook,Stationery,East,1,60.0
+ORD10862,10-02-2024,C145,P003,Notebook,Stationery,North,1,60.0
+ORD10135,02-14-2024,C128,P008,USB-C Cable,Electronics,north,3,299.0
+ORD10496,13/05/2025,C116,P008,USB-C Cable,Electronics,East,1,299.0
+ORD10473,08-17-2024,C122,P005,Water Bottle,Home, East ,2,349.0
+ORD10934,24/01/2025,C158,P005,Water Bottle,Home,North,1,349.0
+ORD10005,2025-01-22,C129,P006,Backpack,Accessories, East ,2,1599.0
+ORD10590,2024-09-19,C124,P002,Mechanical Keyboard,Electronics,north,1,2499.0
+ORD10877,08/02/2025,C139,P007,Ballpoint Pen (Pack of 10),Stationery,East,10,120.0
+ORD11194,2024-12-09,C153,P008,USB-C Cable,Electronics,West,5,299.0
+ORD10660,11-18-2024,C155,P003,Notebook,Stationery,South,5,60.0
+ORD10019,07-24-2024,C138,P008,USB-C Cable,Electronics,East,1,299.0
+ORD10292,18/05/2024,C138,P005,Water Bottle,Home,SOUTH,2,349.0
+ORD10022,08-07-2024,C132,P002,Mechanical Keyboard,Electronics, East ,1,2499.0
+ORD10591,2025-05-18,C100,P006,Backpack,Accessories,north,2,1599.0
+ORD11196,2024-03-30,C159,P007,Ballpoint Pen (Pack of 10),Stationery,SOUTH,2,120.0
+ORD10393,2024-02-24,C110,P008,USB-C Cable,Electronics,West,1,299.0
+ORD10606,2024-06-05,C109,P005,Water Bottle,Home,East,1,349.0
+ORD10335,05-16-2024,C119,P002,Mechanical Keyboard,Electronics,East,1,2499.0
+ORD10616,24/02/2024,C112,P001,Wireless Mouse,Electronics,South,2,799.0
+ORD10176,2025-03-23,C128,P005,Water Bottle,Home, East ,1,349.0
+ORD10464,06/05/2024,C159,P006,Backpack,Accessories, East ,1,1599.0
+ORD10128,30/03/2025,C117,P002,Mechanical Keyboard,Electronics,north,10,2499.0
+ORD10123,09-25-2024,C116,P006,Backpack,Accessories, East ,1,1599.0
+ORD10432,07/04/2025,C111,P003,Notebook,Stationery,West,1,60.0
+ORD10282,05/12/2024,C115,P007,Ballpoint Pen (Pack of 10),Stationery,East,1,120.0
+ORD11113,2024-06-01,C139,P008,USB-C Cable,Electronics,SOUTH,1,299.0
+ORD10511,2024-06-02,C104,P001,Wireless Mouse,Electronics,West,1,799.0
+ORD10506,10/05/2025,C136,P003,Notebook,Stationery,South,10,60.0
+ORD10822,11/06/2025,C120,P005,Water Bottle,Home,West,2,349.0
+ORD10051,25/11/2024,C100,P003,Notebook,Stationery,West,2,60.0
+ORD10202,08/03/2024,C135,P006,Backpack,Accessories,West,3,1599.0
+ORD10203,11-20-2024,C126,P007,Ballpoint Pen (Pack of 10),Stationery,north,10,120.0
+ORD10328,11/05/2025,C135,P005,Water Bottle,Home, East ,3,349.0
+ORD10833,09/09/2024,C107,P001,Wireless Mouse,Electronics,north,10,799.0
+ORD11191,06-19-2024,C112,P002,Mechanical Keyboard,Electronics,South,1,2499.0
+ORD11028,05-27-2025,C109,P006,Backpack,Accessories,SOUTH,,1599.0
+ORD11166,2025-05-10,C136,P004,Desk Lamp,Home,South,1,899.0
+ORD10699,2025-06-24,C150,P008,USB-C Cable,Electronics, East ,3,299.0
+ORD10864,2025-01-25,C147,P001,Wireless Mouse,Electronics,East,2,799.0
+ORD10154,2024-11-28,C118,P007,Ballpoint Pen (Pack of 10),Stationery,SOUTH,5,120.0
+ORD10570,04-11-2025,C111,P005,Water Bottle,Home,South,5,349.0
+ORD11081,08-09-2024,C153,P001,Wireless Mouse,Electronics,South,2,799.0
+ORD10446,30/10/2024,C157,P002,Mechanical Keyboard,Electronics,SOUTH,1,2499.0
+ORD10435,2024-09-11,C133,P006,Backpack,Accessories,East,1,1599.0
+ORD10581,2024-03-02,C121,P003,Notebook,Stationery,North,10,60.0
+ORD10790,2024-03-20,C127,P003,Notebook,Stationery,South,2,60.0
+ORD10136,03-12-2025,C103,P005,Water Bottle,Home,SOUTH,10,349.0
+ORD10477,2025-06-10,C143,P004,Desk Lamp,Home,West,2,899.0
+ORD10659,01-19-2025,C117,P006,Backpack,Accessories,North,3,1599.0
+ORD10954,04/03/2024,C154,P001,Wireless Mouse,Electronics,West,1,799.0
+ORD10438,2024-08-21,C158,P008,USB-C Cable,Electronics, East ,3,299.0
+ORD10674,07-06-2024,C139,P004,Desk Lamp,Home,South,2,899.0
+ORD10023,17/03/2025,C151,P003,Notebook,Stationery,South,10,60.0
+ORD11072,04/05/2024,C123,P007,Ballpoint Pen (Pack of 10),Stationery,SOUTH,2,
+ORD10020,2024-09-10,C128,P005,Water Bottle,Home,SOUTH,5,349.0
+ORD10251,05-18-2024,C130,P002,Mechanical Keyboard,Electronics,North,1,2499.0
+ORD10644,09/04/2025,C115,P008,USB-C Cable,Electronics,north,1,299.0
+ORD10298,2025-01-21,C116,P008,USB-C Cable,Electronics,SOUTH,1,299.0
+ORD11045,04/01/2024,C122,P006,Backpack,Accessories,West,5,1599.0
+ORD10762,2024-10-19,C110,P003,Notebook,Stationery,East,3,60.0
+ORD10441,07-29-2024,C135,P002,Mechanical Keyboard,Electronics,West,5,2499.0
+ORD10149,10/03/2025,C143,P003,Notebook,Stationery, East ,1,60.0
+ORD11167,02-11-2025,C100,P001,Wireless Mouse,Electronics,North,3,799.0
+ORD10733,2025-06-03,C133,P001,Wireless Mouse,Electronics,South,2,799.0
+ORD10381,2024-03-01,C158,P004,Desk Lamp,Home,East,1,899.0
+ORD11119,13/05/2024,C100,P006,Backpack,Accessories,North,2,1599.0
+ORD11190,04-05-2025,C128,P007,Ballpoint Pen (Pack of 10),Stationery,north,2,120.0
+ORD11131,02-28-2024,C157,P002,Mechanical Keyboard,Electronics,SOUTH,2,2499.0
+ORD10235,21/10/2024,C156,P003,Notebook,Stationery,SOUTH,5,60.0
+ORD10062,03-05-2025,C119,P007,Ballpoint Pen (Pack of 10),Stationery,North,10,120.0
+ORD10816,11/06/2025,C102,P006,Backpack,Accessories,North,1,1599.0
+ORD10722,2024-05-01,C121,P008,USB-C Cable,Electronics,North,1,299.0
+ORD10602,28/11/2024,C136,P005,Water Bottle,Home,North,2,349.0
+ORD10840,04/01/2024,C140,P001,Wireless Mouse,Electronics,SOUTH,1,799.0
+ORD10519,2025-05-30,C130,P007,Ballpoint Pen (Pack of 10),Stationery,north,1,120.0
+ORD11048,02-13-2025,C143,P006,Backpack,Accessories, East ,1,1599.0
+ORD10070,2024-07-22,C158,P002,Mechanical Keyboard,Electronics,East,1,2499.0
+ORD10343,02-11-2025,C102,P001,Wireless Mouse,Electronics,North,1,799.0
+ORD10921,2024-03-31,C142,P004,Desk Lamp,Home,East,5,899.0
+ORD10132,2024-05-28,C150,P004,Desk Lamp,Home,East,,899.0
+ORD10766,29/10/2024,C134,P006,Backpack,Accessories,North,1,1599.0
+ORD10723,05-15-2025,C159,P008,USB-C Cable,Electronics,SOUTH,1,299.0
+ORD10410,2024-08-21,C131,P006,Backpack,Accessories,East,2,1599.0
+ORD10880,31/03/2025,C101,P005,Water Bottle,Home,South,10,349.0
+ORD10785,2024-04-14,C126,P003,Notebook,Stationery,East,2,60.0
+ORD10221,11-02-2024,C125,P003,Notebook,Stationery,north,3,60.0
+ORD10653,28/02/2025,C107,P002,Mechanical Keyboard,Electronics,West,1,2499.0
+ORD10557,09-30-2024,C114,P007,Ballpoint Pen (Pack of 10),Stationery,North,1,120.0
+ORD10868,09/07/2024,C105,P008,USB-C Cable,Electronics,north,2,299.0
+ORD10914,05/08/2024,C145,P003,Notebook,Stationery,SOUTH,10,60.0
+ORD10888,2024-07-23,C105,P003,Notebook,Stationery,East,2,60.0
+ORD11000,04/05/2024,C157,P005,Water Bottle,Home,SOUTH,1,349.0
+ORD10422,09-24-2024,C117,P002,Mechanical Keyboard,Electronics,North,10,2499.0
+ORD10340,2025-01-30,C157,P007,Ballpoint Pen (Pack of 10),Stationery,SOUTH,2,120.0
+ORD10639,2024-05-06,C158,P002,Mechanical Keyboard,Electronics,East,2,2499.0
+ORD10211,2025-02-12,C146,P003,Notebook,Stationery, East ,3,60.0
+ORD10805,13/09/2024,C109,P008,USB-C Cable,Electronics,West,5,299.0
+ORD10576,04-16-2025,C115,P004,Desk Lamp,Home, East ,5,899.0
+ORD10406,2024-04-12,C136,P007,Ballpoint Pen (Pack of 10),Stationery,West,1,120.0
+ORD10355,21/04/2025,C102,P001,Wireless Mouse,Electronics,South,1,799.0
+ORD10513,2025-02-24,C113,P002,Mechanical Keyboard,Electronics,SOUTH,10,2499.0
+ORD10396,2024-07-23,C152,P006,Backpack,Accessories,West,1,1599.0
+ORD10820,04-04-2024,C125,P005,Water Bottle,Home,East,1,349.0
+ORD11050,2025-05-31,C109,P007,Ballpoint Pen (Pack of 10),Stationery,north,2,120.0
+ORD10894,10-26-2024,C113,P002,Mechanical Keyboard,Electronics,SOUTH,1,2499.0
+ORD11016,04/04/2025,C104,P003,Notebook,Stationery, East ,3,60.0
+ORD10957,27/01/2024,C139,P007,Ballpoint Pen (Pack of 10),Stationery, East ,10,120.0
+ORD10603,2024-11-03,C144,P003,Notebook,Stationery, East ,10,60.0
+ORD10714,20/01/2024,C136,P005,Water Bottle,Home,North,1,349.0
+ORD10189,2024-10-06,C149,P001,Wireless Mouse,Electronics,East,2,799.0
+ORD10409,2025-01-16,C147,P007,Ballpoint Pen (Pack of 10),Stationery,SOUTH,3,120.0
+ORD10987,11-08-2024,C123,P008,USB-C Cable,Electronics, East ,10,299.0
+ORD10561,2024-11-12,C105,P002,Mechanical Keyboard,Electronics,East,1,2499.0
+ORD10549,2024-08-22,C117,P007,Ballpoint Pen (Pack of 10),Stationery,East,3,120.0
+ORD10260,11-22-2024,C141,P007,Ballpoint Pen (Pack of 10),Stationery,North,10,120.0
+ORD10171,06-18-2024,C110,P006,Backpack,Accessories,north,1,1599.0
+ORD10451,16/04/2024,C103,P003,Notebook,Stationery,South,1,60.0
+ORD10284,12-30-2024,C150,P007,Ballpoint Pen (Pack of 10),Stationery,North,3,120.0
+ORD10671,04-01-2025,C127,P001,Wireless Mouse,Electronics,West,1,799.0
+ORD11115,10/12/2024,C144,P001,Wireless Mouse,Electronics,West,5,799.0
+ORD10445,2025-05-20,,P008,USB-C Cable,Electronics,South,3,299.0
+ORD10236,2024-02-08,C136,P005,Water Bottle,Home, East ,1,349.0
+ORD10748,10/04/2025,C136,P005,Water Bottle,Home,SOUTH,1,349.0
+ORD10443,09-26-2024,C106,P002,Mechanical Keyboard,Electronics,East,1,2499.0
+ORD10313,06-26-2024,C136,P003,Notebook,Stationery,West,5,60.0
+ORD11049,04-12-2024,C159,P002,Mechanical Keyboard,Electronics,West,3,2499.0
+ORD11061,05-04-2025,C107,P006,Backpack,Accessories,north,2,1599.0
+ORD11160,09-21-2024,C127,P003,Notebook,Stationery,North,1,60.0
+ORD11098,2024-06-28,C156,P001,Wireless Mouse,Electronics,South,10,799.0
+ORD10061,01-21-2024,C153,P006,Backpack,Accessories,West,10,1599.0
+ORD11172,2025-01-31,C154,P003,Notebook,Stationery,East,3,60.0
+ORD10250,09/03/2025,C147,P001,Wireless Mouse,Electronics,East,5,799.0
+ORD10522,26/03/2024,C130,P006,Backpack,Accessories,West,1,1599.0
+ORD11069,06-11-2025,C130,P007,Ballpoint Pen (Pack of 10),Stationery,North,1,120.0
+ORD10009,19/11/2024,C103,P004,Desk Lamp,Home, East ,3,899.0
+ORD10011,03-14-2025,C147,P008,USB-C Cable,Electronics,East,1,299.0
+ORD11120,2024-10-09,C133,P006,Backpack,Accessories,SOUTH,3,1599.0
+ORD10992,2025-06-20,C124,P003,Notebook,Stationery,North,2,60.0
+ORD10711,2024-12-06,C117,P006,Backpack,Accessories,South,2,1599.0
+ORD10703,04/04/2025,C155,P007,Ballpoint Pen (Pack of 10),Stationery,East,10,120.0
+ORD10241,23/05/2024,C125,P007,Ballpoint Pen (Pack of 10),Stationery,north,5,120.0
+ORD10065,10/04/2025,C103,P007,Ballpoint Pen (Pack of 10),Stationery, East ,1,120.0
+ORD10366,02/11/2024,C122,P006,Backpack,Accessories,North,1,1599.0
+ORD10021,2024-03-01,C114,P002,Mechanical Keyboard,Electronics,North,,2499.0
+ORD10612,2025-01-17,C102,P006,Backpack,Accessories,north,10,1599.0
+ORD10369,2024-05-11,C104,P002,Mechanical Keyboard,Electronics, East ,2,2499.0
+ORD10330,2024-11-05,C144,P008,USB-C Cable,Electronics,West,1,299.0
+ORD10924,24/11/2024,C156,P004,Desk Lamp,Home, East ,2,899.0
+ORD10643,14/04/2025,C100,P003,Notebook,Stationery,South,1,60.0
+ORD10769,2024-10-11,C141,P006,Backpack,Accessories,East,1,1599.0
+ORD10860,05-25-2025,C111,P004,Desk Lamp,Home,north,1,899.0
+ORD10431,11-19-2024,C157,P004,Desk Lamp,Home,West,3,899.0
+ORD10157,2024-04-15,C152,P004,Desk Lamp,Home,East,3,899.0
+ORD10997,12/04/2025,C102,P006,Backpack,Accessories,West,10,1599.0
+ORD10151,2024-08-04,C138,P008,USB-C Cable,Electronics,North,2,299.0
+ORD10848,08-29-2024,C109,P004,Desk Lamp,Home,South,5,
+ORD10045,02-13-2025,C149,P006,Backpack,Accessories, East ,2,1599.0
+ORD11006,2025-01-01,C100,P007,Ballpoint Pen (Pack of 10),Stationery,North,1,120.0
+ORD10207,2024-02-12,C146,P003,Notebook,Stationery,South,1,60.0
+ORD10801,06-19-2025,C131,P006,Backpack,Accessories,North,1,1599.0
+ORD10426,04/07/2024,C110,P008,USB-C Cable,Electronics,north,3,299.0
+ORD10741,2024-12-17,C154,P001,Wireless Mouse,Electronics,East,1,799.0
+ORD11013,2025-01-12,C142,P007,Ballpoint Pen (Pack of 10),Stationery,West,2,120.0
+ORD10159,03-28-2025,C120,P008,USB-C Cable,Electronics, East ,3,299.0
+ORD11188,28/05/2024,C138,P007,Ballpoint Pen (Pack of 10),Stationery,north,1,120.0
+ORD10370,08/02/2025,C103,P006,Backpack,Accessories,North,1,1599.0
+ORD10537,04-14-2025,C149,P005,Water Bottle,Home,West,10,349.0
+ORD10579,2025-02-09,,P004,Desk Lamp,Home,East,5,899.0
+ORD10291,19/03/2024,C117,P008,USB-C Cable,Electronics,North,1,299.0
+ORD10220,2025-04-12,C145,P007,Ballpoint Pen (Pack of 10),Stationery,North,1,120.0
+ORD10252,05-16-2024,C158,P007,Ballpoint Pen (Pack of 10),Stationery,West,3,120.0
+ORD10941,18/04/2025,C151,P006,Backpack,Accessories,South,,1599.0
+ORD10228,09-27-2024,C146,P006,Backpack,Accessories,SOUTH,3,1599.0
+ORD10212,2024-04-09,C107,P006,Backpack,Accessories,East,1,1599.0
+ORD10048,20/07/2024,C100,P004,Desk Lamp,Home,North,2,899.0
+ORD10295,06/02/2025,C120,P005,Water Bottle,Home,north,10,349.0
+ORD10170,2025-06-23,C154,P004,Desk Lamp,Home,South,1,899.0
+ORD10564,13/11/2024,C156,P003,Notebook,Stationery,SOUTH,10,60.0
+ORD10687,28/01/2025,C111,P007,Ballpoint Pen (Pack of 10),Stationery,north,5,120.0
+ORD10534,22/12/2024,C158,P004,Desk Lamp,Home,SOUTH,1,899.0
+ORD10775,06/10/2024,C105,P006,Backpack,Accessories,north,1,
+ORD10503,01/06/2024,C157,P004,Desk Lamp,Home,north,1,899.0
+ORD11097,06-24-2025,C134,P004,Desk Lamp,Home,SOUTH,1,899.0
+ORD10397,11/02/2025,C105,P001,Wireless Mouse,Electronics,South,2,799.0
+ORD10609,07-19-2024,C135,P007,Ballpoint Pen (Pack of 10),Stationery, East ,1,120.0
+ORD10455,01-12-2024,C135,P006,Backpack,Accessories,South,5,1599.0
+ORD10491,01/02/2024,C148,P005,Water Bottle,Home,north,2,349.0
+ORD10383,03-23-2025,C108,P007,Ballpoint Pen (Pack of 10),Stationery,East,1,120.0
+ORD10734,30/04/2025,C107,P008,USB-C Cable,Electronics,East,2,299.0
+ORD10930,02-21-2025,C135,P002,Mechanical Keyboard,Electronics,North,2,2499.0
+ORD10268,02-16-2024,C158,P002,Mechanical Keyboard,Electronics, East ,10,2499.0
+ORD10052,06-22-2024,C130,P008,USB-C Cable,Electronics,SOUTH,10,299.0
+ORD10784,2024-05-27,C123,P005,Water Bottle,Home,SOUTH,2,349.0
+ORD11172,2025-01-31,C154,P003,Notebook,Stationery,East,3,60.0
+ORD10162,2024-06-03,C112,P001,Wireless Mouse,Electronics, East ,10,799.0
+ORD11114,2024-07-23,C112,P002,Mechanical Keyboard,Electronics,West,1,2499.0
+ORD10057,03-29-2025,C133,P008,USB-C Cable,Electronics, East ,1,299.0
+ORD10314,2025-01-02,C120,P003,Notebook,Stationery,East,10,60.0
+ORD10024,2024-04-10,C103,P007,Ballpoint Pen (Pack of 10),Stationery,West,5,120.0
+ORD10495,02-25-2024,C116,P003,Notebook,Stationery,South,1,60.0
+ORD10053,08-28-2024,C139,P002,Mechanical Keyboard,Electronics,north,2,2499.0
+ORD10192,2025-03-12,C120,P003,Notebook,Stationery,East,2,60.0
+ORD10191,03-16-2025,C151,P008,USB-C Cable,Electronics, East ,3,299.0
+ORD10418,10/01/2024,C132,P004,Desk Lamp,Home,East,2,
+ORD10661,2024-11-05,C156,P001,Wireless Mouse,Electronics,West,2,799.0
+ORD10326,04-05-2024,C120,P005,Water Bottle,Home,West,3,349.0
+ORD11133,13/08/2024,C138,P007,Ballpoint Pen (Pack of 10),Stationery, East ,2,120.0
+ORD10533,08/02/2025,C117,P004,Desk Lamp,Home,South,1,899.0
+ORD10803,03-10-2025,C154,P006,Backpack,Accessories,East,2,1599.0
+ORD11182,06/08/2024,C134,P008,USB-C Cable,Electronics,East,1,299.0
+ORD10243,2024-11-10,C115,P001,Wireless Mouse,Electronics,SOUTH,2,799.0
+ORD11033,2024-06-14,C143,P003,Notebook,Stationery,north,2,60.0
+ORD10259,06-28-2024,C126,P005,Water Bottle,Home,SOUTH,1,349.0
+ORD10204,2024-07-05,C122,P002,Mechanical Keyboard,Electronics,West,10,2499.0
+ORD10474,18/02/2024,C151,P007,Ballpoint Pen (Pack of 10),Stationery,north,2,120.0
+ORD10896,15/12/2024,C100,P004,Desk Lamp,Home,West,10,899.0
+ORD10325,05/04/2024,C128,P003,Notebook,Stationery,SOUTH,2,60.0
+ORD11060,02-05-2024,C109,P008,USB-C Cable,Electronics,South,10,299.0
+ORD10652,2024-07-17,C156,P008,USB-C Cable,Electronics,West,10,299.0
+ORD10826,2024-01-29,C125,P003,Notebook,Stationery,SOUTH,2,60.0
+ORD10356,11-07-2024,C100,P005,Water Bottle,Home,North,3,349.0
+ORD10800,05-02-2025,C154,P008,USB-C Cable,Electronics,north,2,299.0
+ORD10264,10/08/2024,C102,P005,Water Bottle,Home,SOUTH,5,349.0
+ORD10879,2024-07-14,C115,P004,Desk Lamp,Home,SOUTH,10,899.0
+ORD11184,2024-05-25,C117,P004,Desk Lamp,Home, East ,1,899.0
+ORD10106,2025-05-22,C150,P008,USB-C Cable,Electronics,West,5,299.0
+ORD10806,10/03/2024,C101,P008,USB-C Cable,Electronics,SOUTH,2,299.0
+ORD10395,2024-06-06,C125,P005,Water Bottle,Home,South,2,349.0
+ORD10802,2024-06-21,C144,P002,Mechanical Keyboard,Electronics,South,1,2499.0
+ORD11139,2024-01-10,C140,P004,Desk Lamp,Home,East,1,899.0
